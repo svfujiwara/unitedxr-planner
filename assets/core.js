@@ -326,6 +326,14 @@
     }
     return out;
   }
+  // 「私の予定」の並び(日時順の枠)に対して、いまとの関係を決める。info は brusselsParts の結果
+  // status: past(終了)・live(進行中)・future(これから)。今日の区切り線は、今日の最初の future の前、無ければ今日の最後の後
+  function mineTimeline(sorted, info) {
+    var status = {};
+    sorted.forEach(function (s) { status[s.id] = s.date < info.date ? 'past' : s.date > info.date ? 'future' : s.end <= info.min ? 'past' : s.start <= info.min ? 'live' : 'future'; });
+    var today = sorted.filter(function (s) { return s.date === info.date; }), first = today.filter(function (s) { return status[s.id] === 'future'; })[0];
+    return { status: status, dividerBefore: first ? first.id : null, dividerAtEnd: !!(today.length && !first) };
+  }
   // ヘッダーを畳むかの判断(下へ一定量で畳み、上へ少し戻すと出す。上端付近では常に出す)
   function headerStep(st, top, last) {
     var d = top - last, acc = (d > 0) === (st.acc > 0) ? st.acc + d : d, min = st.min;
@@ -337,5 +345,5 @@
   function hhmm(m) { return pad(Math.floor(m / 60)) + ':' + pad(m % 60); }
   return { KEY_SEL: KEY_SEL, KEY_PREF: KEY_PREF, TRAVEL_MIN: TRAVEL_MIN, safeStorage: safeStorage, loadSelection: loadSelection, saveSelection: saveSelection,
     loadPrefs: loadPrefs, savePrefs: savePrefs, encodeShare: encodeShare, decodeShare: decodeShare, overlap: overlap, analyze: analyze,
-    filterSessions: filterSessions, recsByDay: recsByDay, sortSessions: sortSessions, assignLanes: assignLanes, buildICS: buildICS, localStamp: localStamp, jstRange: jstRange, googleCalendarUrl: googleCalendarUrl, TZ: TZ, PEOPLE: PEOPLE, slotState: slotState, busyBands: busyBands, headerStep: headerStep, peerAt: peerAt, diffPeer: diffPeer, dayDiff: dayDiff, brusselsParts: brusselsParts, nowState: nowState, fmtUntil: fmtUntil, duoRows: duoRows, resolveSelection: resolveSelection, sanitizeIds: sanitizeIds, removedHits: removedHits, parseRoomKey: parseRoomKey, extractSecrets: extractSecrets, stripRoomKey: stripRoomKey, newRoomKey: newRoomKey, roomHash: roomHash, icsEscape: icsEscape, fold: fold, hhmm: hhmm };
+    filterSessions: filterSessions, recsByDay: recsByDay, sortSessions: sortSessions, assignLanes: assignLanes, buildICS: buildICS, localStamp: localStamp, jstRange: jstRange, googleCalendarUrl: googleCalendarUrl, TZ: TZ, PEOPLE: PEOPLE, slotState: slotState, busyBands: busyBands, headerStep: headerStep, mineTimeline: mineTimeline, peerAt: peerAt, diffPeer: diffPeer, dayDiff: dayDiff, brusselsParts: brusselsParts, nowState: nowState, fmtUntil: fmtUntil, duoRows: duoRows, resolveSelection: resolveSelection, sanitizeIds: sanitizeIds, removedHits: removedHits, parseRoomKey: parseRoomKey, extractSecrets: extractSecrets, stripRoomKey: stripRoomKey, newRoomKey: newRoomKey, roomHash: roomHash, icsEscape: icsEscape, fold: fold, hhmm: hhmm };
 });

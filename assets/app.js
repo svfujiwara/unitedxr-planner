@@ -46,7 +46,7 @@
       selected: '選択中', conflictBadge: 'かち合い', travelBadge: '移動注意',
       titleShort: 'UnitedXR 2026', allShort: '全日', navDuo: '二人', navMine: '私の予定', navMenu: 'メニュー', navAria: '表示の切り替え', duoTitle: '二人の予定',
       now: 'いま', nowLive: '進行中', nowNext: '次', nowIn: 'あと%u', nowTill: '〜%t', nowNone: '次の予定はありません', nowEmpty: '予定を選ぶと「次」が出ます', nowBefore: '開幕まで あと%d日', nowAfter: '会期は終了しました', nowBetween: '会期外です',
-      nowOutToast: '会期外です。ブリュッセルはいま %d %t です(会期は 12/7〜9)', nowLineAria: 'ブリュッセルの現在時刻 %t', cnt: '件', removedNote: '公式の日程から削除された予定があり、参加予定から外しました(%n件): %t', hintPlus: '丸い「＋」を押すと参加予定に入ります。横にスクロールすると他の会場が見えます。★ は R&D のおすすめです。', legendBands: '左の時刻の帯: 青=自分の予定の時間、線=相手(%w)の予定の時間。「一緒」=同じ枠、「別行動」=重なる別の枠。', syncShort_ok_: '', syncShort_ok: '共有中', syncShort_pending: '未送信', syncShort_offline: '圏外', syncShort_error: '異常', syncShort_wait: '接続中', syncShort_off: '', duoIdle: '%w はいま予定なし・次は', nowLocal: '現地', nowJump: 'いまの位置へ移動',
+      nowOutToast: '会期外です。ブリュッセルはいま %d %t です(会期は 12/7〜9)', nowLineAria: 'ブリュッセルの現在時刻 %t', cnt: '件', removedNote: '公式の日程から削除された予定があり、参加予定から外しました(%n件): %t', hintPlus: '丸い「＋」を押すと参加予定に入ります。横にスクロールすると他の会場が見えます。★ は R&D のおすすめです。', legendBands: '左の時刻の帯: 青=自分の予定の時間、線=相手(%w)の予定の時間。「一緒」=同じ枠、「別行動」=重なる別の枠。', syncShort_ok_: '', syncShort_ok: '共有中', syncShort_pending: '未送信', syncShort_offline: '圏外', syncShort_error: '異常', syncShort_wait: '接続中', syncShort_off: '', duoIdle: '%w はいま予定なし・次は', nowLocal: '現地', nowLiveFull: 'いま進行中', clockZone: 'ブリュッセル', clockBefore: 'あと%d日', clockAfter: '終了', nowJump: 'いまの位置へ移動',
       whoTitle: 'あなたは誰ですか?', whoLead: 'F と N は、二人の予定を見分けるための印です(イニシャルだけ)。相手が N なら、あなたは F を選びます。この端末に記憶され、あとからいつでも切り替えられます。', whoLater: '1人で使う(あとで決める)', whoSet: '%w として使います', whoBadgeAria: '自分は %w(押すと切り替え)', whoUnsetAria: '自分は誰か選ぶ', whoHow: '「＋ 参加」で参加予定に入ります。題を押すと全文・登壇者・公式リンクが開きます。時刻はブリュッセル現地時間です。',
       roomTitle: '二人で共有', roomHint: '相手の予定をここに出すには、共有ルームを作って相手を招待します。', roomCreateShort: '共有ルームを作る', roomLead: '二人の予定が自動で同期されています。サーバーに保存されるのは、選んだセッションの番号と F / N の印だけです。自分が F か N かは、メニューの「あなたは誰ですか?」でいつでも切り替えられます。', roomCreate: '共有ルームを作る', roomInvite: '招待リンクをコピー', roomSend: '招待リンクを送る', roomInviteHelp: 'リンクを知っている人は誰でもこのルームに入れます。二人以外には送らないでください。', roomLeave: 'この端末の共有をやめる', roomLeft: '共有をやめました(予定はこの端末に残ります)', roomNoServer: '二人共有はまだ始まっていません。開始リンク(または QR)を開くと始まります。一人用ではそのまま使えます。', epSwitchConfirm: '共有サーバーの場所が、いまのものと違うリンクです。切り替えると、予定の送り先が変わります。信頼できる相手のリンクのときだけ続けてください。切り替えますか?', roomSwitchConfirm: 'いまの共有ルームから、リンクの共有ルームへ切り替えます。よろしいですか?(いまの部屋の予定はこの端末に残りますが、もう同期されません)', setupDone: '二人共有の設定を取り込みました', syncDenied: 'アクセスコードが合いません。開始リンクを開き直してください。', statusNone: '二人共有はまだ始まっていません。開始リンク(または QR)を開いてください。', statusWho: '自分が F か N かを選ぶと、共有が始まります。', statusError: '共有サーバーに届いていません。通信を確かめるか、開始リンクを開き直してください。', startedAs: '%w として、二人共有を始めました', sharedNote: '参加予定に追加しました。相手の画面にも数秒で出ます', syncNone: '共有なし', roomJoined: '共有ルームに接続しました', copiedInvite: '招待リンクをコピーしました', roomYou: '自分',
       syncOk: '同期済み', syncPending: '未送信', syncOffline: 'オフライン', syncError: '接続エラー', syncWait: '接続中', syncOff: '共有なし',
@@ -90,7 +90,7 @@
       selected: 'Selected', conflictBadge: 'Clash', travelBadge: 'Walk',
       titleShort: 'UnitedXR 2026', allShort: 'All', navDuo: 'Together', navMine: 'My plan', navMenu: 'Menu', navAria: 'Switch view', duoTitle: 'Our plans',
       now: 'Now', nowLive: 'Live', nowNext: 'Next', nowIn: 'in %u', nowTill: 'until %t', nowNone: 'Nothing planned next', nowEmpty: 'Pick sessions and the next one shows here', nowBefore: 'Starts in %d day(s)', nowAfter: 'The event has ended', nowBetween: 'Outside the event',
-      nowOutToast: 'Outside the event. It is %d %t in Brussels (event: 7–9 Dec)', nowLineAria: 'Current time in Brussels %t', cnt: '', removedNote: 'Sessions removed from the official agenda were dropped from your plan (%n): %t', hintPlus: 'Press the round "+" to add a session. Scroll sideways for other venues. ★ marks the R&D picks.', legendBands: 'Bands by the time axis: blue = your time, line = the other person (%w). "Together" = same session, "Apart" = overlapping different sessions.', syncShort_ok_: '', syncShort_ok: 'Synced', syncShort_pending: 'Unsent', syncShort_offline: 'Offline', syncShort_error: 'Error', syncShort_wait: '…', syncShort_off: '', duoIdle: '%w: nothing now · next', nowLocal: 'Local', nowJump: 'Jump to now',
+      nowOutToast: 'Outside the event. It is %d %t in Brussels (event: 7–9 Dec)', nowLineAria: 'Current time in Brussels %t', cnt: '', removedNote: 'Sessions removed from the official agenda were dropped from your plan (%n): %t', hintPlus: 'Press the round "+" to add a session. Scroll sideways for other venues. ★ marks the R&D picks.', legendBands: 'Bands by the time axis: blue = your time, line = the other person (%w). "Together" = same session, "Apart" = overlapping different sessions.', syncShort_ok_: '', syncShort_ok: 'Synced', syncShort_pending: 'Unsent', syncShort_offline: 'Offline', syncShort_error: 'Error', syncShort_wait: '…', syncShort_off: '', duoIdle: '%w: nothing now · next', nowLocal: 'Local', nowLiveFull: 'In progress now', clockZone: 'Brussels', clockBefore: 'in %d d', clockAfter: 'ended', nowJump: 'Jump to now',
       whoTitle: 'Who are you?', whoLead: 'A mark to tell your two plans apart (initial only, remembered on this device). You can switch any time.', whoLater: 'Decide later', whoSet: 'Using as %w', whoBadgeAria: 'I am %w (press to switch)', whoUnsetAria: 'Choose who you are', whoHow: 'Press "Join" to add a session. Open a title for the full text, speakers and the official link. Times are Brussels local time.',
       roomTitle: 'Share with each other', roomHint: 'To see the other person\'s plan here, create a shared room and invite them.', roomCreateShort: 'Create shared room', roomLead: 'Your two plans sync automatically. Only the numbers of the sessions you pick and your F / N mark are stored on the server. You can switch between F and N any time in the menu.', roomCreate: 'Create a shared room', roomInvite: 'Copy invite link', roomSend: 'Send invite link', roomInviteHelp: 'Anyone with the link can join this room. Send it to the two of you only.', roomLeave: 'Stop sharing on this device', roomLeft: 'Stopped sharing (your plan stays on this device)', roomNoServer: 'Sharing has not started. Open the start link (or QR) to begin. Solo use works as is.', epSwitchConfirm: 'This link points to a different sync server, so your plan would be sent elsewhere. Continue only if you trust the sender. Switch?', roomSwitchConfirm: 'Switch from the current shared room to the one in this link? (Your current plan stays on this device but will no longer sync.)', setupDone: 'Sharing is set up', syncDenied: 'The access code does not match. Open the start link again.', statusNone: 'Two-person sharing has not started. Open the start link (or QR).', statusWho: 'Choose whether you are F or N to start sharing.', statusError: 'Cannot reach the sync server. Check your connection or open your start link again.', startedAs: 'Sharing started as %w', sharedNote: 'Added. It appears on the other person\'s screen within seconds', syncNone: 'Not shared', roomJoined: 'Connected to the shared room', copiedInvite: 'Invite link copied', roomYou: 'You',
       syncOk: 'Synced', syncPending: 'Unsent', syncOffline: 'Offline', syncError: 'Connection error', syncWait: 'Connecting', syncOff: 'Not shared',
@@ -362,10 +362,10 @@
     o = o || {};
     var on = sel.has(s.id), cf = analysis.conflicts[s.id], tv = analysis.travel[s.id];
     var isLive = live.has(s.id);
-    return h('article', { class: 'card tr' + (s.star ? ' is-rec' : '') + (on ? ' is-sel' : '') + (s.ops ? ' is-ops' : '') + (cf ? ' has-conf' : '') + (isLive ? ' is-live' : ''), 'data-id': s.id, style: '--h:' + trackHue(s.track) },
+    return h('article', { class: 'card tr' + (o.past ? ' is-past' : '') + (s.star ? ' is-rec' : '') + (on ? ' is-sel' : '') + (s.ops ? ' is-ops' : '') + (cf ? ' has-conf' : '') + (isLive ? ' is-live' : ''), 'data-id': s.id, style: '--h:' + trackHue(s.track) },
       h('div', { class: 'time' }, h('span', { class: 'time-r', text: fmtRange(s) }), h('span', { class: 'time-d', text: t('local') + ' · ' + t('min', { n: s.end - s.start }) }), h('span', { class: 'time-j', text: t('jstShort', { r: C.jstRange(s.start, s.end, state.lang) }) })),
       h('div', { class: 'cbody' },
-        h('div', { class: 'meta' }, trackChip(s), h('span', { class: 'room', text: where(s) }), isLive ? h('span', { class: 'badge b-live', text: t('nowLive') }) : null, badges(s), pbs(s, true)),
+        h('div', { class: 'meta' }, trackChip(s), h('span', { class: 'room', text: where(s) }), isLive ? h('span', { class: 'badge b-live', text: o.liveText || t('nowLive') }) : null, o.nextText ? h('span', { class: 'badge b-next', text: o.nextText }) : null, badges(s), pbs(s, true)),
         h('h3', { class: 'ctitle' }, h('button', { type: 'button', class: 'open', 'data-act': 'open', 'data-id': s.id, text: title(s), lang: state.lang === 'en' ? 'en' : 'ja' })),
         h('p', { class: 'ctitle2', lang: state.lang === 'en' ? 'ja' : 'en', text: title2(s) }),
         whyEl(s),
@@ -376,12 +376,13 @@
       s.ops ? null : toggleBtn(s));
   }
 
+  function nowMarkerEl(ns) { return h('div', { class: 'now-marker', role: 'separator', 'aria-label': t('nowLineAria', { t: C.hhmm(ns.info.min) }) }, h('span', { class: 'now-tag', text: t('now') + ' ' + C.hhmm(ns.info.min) }), h('i', {})); }
   function listView(list, analysis) {
     var root = h('div', { class: 'list' });
     root.appendChild(h('p', { class: 'result-count', 'aria-live': 'polite', text: t('countOf', { n: list.length }) }));
     if (!list.length) return emptyBlock(root, t('none'), t('noneHint'));
     var cur = -1, sec, ns = nowFor(sel), markerDone = false;
-    function marker() { return h('div', { class: 'now-marker', role: 'separator', 'aria-label': t('nowLineAria', { t: C.hhmm(ns.info.min) }) }, h('span', { class: 'now-tag', text: C.hhmm(ns.info.min) }), h('i', {})); }
+    function marker() { return nowMarkerEl(ns); }
     var sorted = C.sortSessions(list);
     sorted.forEach(function (s, i) {
       if (s.day !== cur) {
@@ -509,26 +510,33 @@
         h('p', {}, h('button', { type: 'button', class: 'btn', 'data-act': 'stars', text: t('pickStarsN', { n: S.filter(function (s) { return s.star; }).length }) }))));
       return root;
     }
+    var tools = h('div', { class: 'mine-tools' });
     var nt = Object.keys(analysis.travel).length;
     var pairs = 0; Object.keys(analysis.conflicts).forEach(function (k) { pairs += analysis.conflicts[k].length; }); pairs = pairs / 2;
     root.appendChild(h('div', { class: 'mine-sum' }, h('p', { class: 'mine-n', text: t('mineN', { n: list.length }) }),
       h('p', { class: 'mine-s ' + ((pairs || nt) ? 'bad' : 'good'), text: (pairs || nt) ? t('sumConf', { c: pairs, t: Math.round(nt / 2) }) : t('sumOk') })));
-    root.appendChild(h('div', { class: 'mine-actions no-print' },
+    tools.appendChild(h('div', { class: 'mine-actions no-print' },
       h('button', { type: 'button', class: 'btn', 'data-act': 'print', text: t('print') }),
       h('button', { type: 'button', class: 'btn', 'data-act': 'ics', text: t('ics') }),
       h('button', { type: 'button', class: 'btn btn-quiet', 'data-act': 'clearall', text: t('clearAll') })));
-    root.appendChild(h('p', { class: 'share-help no-print', text: t('gcalHelp') }));
+    tools.appendChild(h('p', { class: 'share-help no-print', text: t('gcalHelp') }));
     var url = shareUrl();
-    root.appendChild(h('details', { class: 'share no-print' }, h('summary', { class: 'share-l', text: t('share') }), h('label', { for: 'shareUrl', class: 'sr-only', text: t('share') }),
+    tools.appendChild(h('details', { class: 'share no-print' }, h('summary', { class: 'share-l', text: t('share') }), h('label', { for: 'shareUrl', class: 'sr-only', text: t('share') }),
       h('div', { class: 'share-row' }, h('input', { id: 'shareUrl', type: 'text', readonly: true, value: url, class: 'share-in' }), h('button', { type: 'button', class: 'btn', 'data-act': 'copy', text: t('copy') })),
       h('p', { class: 'share-help', text: t('shareHelp') })));
-    var cur = -1, sec, prev = null;
-    list.forEach(function (s) {
-      if (s.day !== cur) { cur = s.day; prev = null; sec = h('section', { class: 'day-sec' }, h('h2', { class: 'day-h', text: fmtDate(days[s.day], true) })); root.appendChild(sec); }
+    var cur = -1, sec, prev = null, ns = nowFor(sel), tl = C.mineTimeline(list, ns.info), nextId = ns.next ? ns.next.id : null;
+    list.forEach(function (s, idx) {
+      if (s.day !== cur) {
+        if (cur !== -1 && tl.dividerAtEnd && days[cur] === ns.info.date) sec.appendChild(nowMarkerEl(ns));
+        cur = s.day; prev = null; sec = h('section', { class: 'day-sec' }, h('h2', { class: 'day-h', text: fmtDate(days[s.day], true) })); root.appendChild(sec);
+      }
+      if (tl.dividerBefore === s.id) sec.appendChild(nowMarkerEl(ns));
       if (prev && s.start > prev.end && !(s.start < prev.end)) { var gap = s.start - prev.end; if (gap >= 15) sec.appendChild(h('p', { class: 'gap', text: t('free', { m: gap }) })); }
-      sec.appendChild(card(s, analysis, { compact: true }));
+      sec.appendChild(card(s, analysis, { compact: true, past: tl.status[s.id] === 'past', liveText: t('nowLiveFull'), nextText: s.id === nextId ? t('nowIn', { u: C.fmtUntil(ns.next.mins, state.lang) }) : null }));
       if (!prev || s.end > prev.end) prev = s;
     });
+    if (tl.dividerAtEnd && sec && days[cur] === ns.info.date) sec.appendChild(nowMarkerEl(ns));
+    root.appendChild(tools);
     return root;
   }
 
@@ -652,7 +660,15 @@
       h('span', { class: 'now-mid' }), h('span', { class: 'now-r' })),
       h('button', { type: 'button', class: 'flow-b', 'data-act': 'flow', 'data-fk': 'flow', hidden: true }));
   }
+  function renderClock() {
+    var el = $('clock'); if (!el) return;
+    var I = nowFor(sel).info, ns = nowFor(sel), extra = '';
+    if (ns.phase === 'before') extra = ' · ' + t('clockBefore', { d: C.dayDiff(I.date, days[0]) }); else if (ns.phase === 'after') extra = ' · ' + t('clockAfter');
+    var kids = [h('b', { text: (ns.phase === 'during' ? t('now') : fmtShort(I.date)) + ' ' + C.hhmm(I.min) }), h('small', { text: t('clockZone') })]; if (extra) kids.push(h('small', { class: 'clock-x', text: extra })); el.replaceChildren.apply(el, kids);
+    el.setAttribute('aria-label', t('nowLineAria', { t: C.hhmm(I.min) }) + extra);
+  }
   function renderNow() {
+    renderClock();
     var el = $('nowStrip'); if (!el.firstChild) buildNowStrip();
     var ns = nowFor(sel), I = ns.info, mid = '', right = '', btn = el.firstChild;
     function q(c) { return btn.querySelector('.' + c); }
@@ -817,7 +833,8 @@
     renderNow();
     var line = document.querySelector('.now-line');
     if (line) { var I = nowFor(sel).info, g = line.getAttribute('data-min0'); line.style.top = ((I.min + I.sec / 60 - Number(g)) * PX) + 'px'; var lt = line.querySelector('.now-tag'); if (lt) lt.textContent = C.hhmm(I.min); }
-    var mk2 = document.querySelector('.now-marker .now-tag'); if (mk2) mk2.textContent = C.hhmm(nowFor(sel).info.min);
+    var nsx = nowFor(sel), mk2 = document.querySelector('.now-marker .now-tag'); if (mk2) { mk2.textContent = t('now') + ' ' + C.hhmm(nsx.info.min); var sep = mk2.parentNode; if (sep) sep.setAttribute('aria-label', t('nowLineAria', { t: C.hhmm(nsx.info.min) })); }
+    var nb = document.querySelector('.badge.b-next'); if (nb && nsx.next) nb.textContent = t('nowIn', { u: C.fmtUntil(nsx.next.mins, state.lang) });
   }
   function render() {
     var ae = document.activeElement, focusKey = null, main = $('main');
