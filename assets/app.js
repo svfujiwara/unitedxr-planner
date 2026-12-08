@@ -43,7 +43,16 @@
       expoBand: '展示・プレイグラウンド開場', lunch: 'ランチ', gridHint: '横にスクロールできます。時刻はブリュッセル現地時間です。', allHidden: '右にも会場があります',
       gcal: 'Google カレンダーに追加', gcalHelp: 'まとめて入れるときは、上の「カレンダー(.ics)に書き出す」で作ったファイルを、Google カレンダーの 設定 → インポート/エクスポート → インポート で選びます。(Google の URL では一括追加できません。)', localNote: 'ブリュッセル現地時間', local: '現地', gcalAria: '%t を Google カレンダーに追加(新しいタブで開きます)', jst: '日本時間 %r', jstShort: '日本 %r',
       recShort: 'おすすめ', recs: '★ おすすめ', recsTitle: 'R&D のおすすめ(%n 件)', recsLead: 'R&D 担当が選んだ、日ごとのおすすめです。「見どころ」の一言は、題・説明・登壇者から言える範囲だけを書いています。', pickStarsDone: '★ おすすめを選択済み', recsDay: '%d・%n 件', why: '見どころ', onlyStarChip: '★ おすすめのみ', legendRec: '★ R&D 担当のおすすめ', legendSel: '✓ 参加予定', legendWarn: '⚠ かち合い・移動注意', legendLabel: '印の見方',
-      selected: '選択中', conflictBadge: 'かち合い', travelBadge: '移動注意'
+      selected: '選択中', conflictBadge: 'かち合い', travelBadge: '移動注意',
+      titleShort: 'UnitedXR 2026', allShort: '全日', navDuo: '二人', navMine: '私の予定', navMenu: 'メニュー', navAria: '表示の切り替え', duoTitle: '二人の予定',
+      now: 'いま', nowLive: '進行中', nowNext: '次', nowIn: 'あと%u', nowTill: '〜%t', nowNone: '次の予定はありません', nowEmpty: '予定を選ぶと「次」が出ます', nowBefore: '開幕まで あと%d日', nowAfter: '会期は終了しました', nowBetween: '会期外です',
+      nowOutToast: '会期外です。ブリュッセルはいま %d %t です(会期は 12/7〜9)', nowLineAria: 'ブリュッセルの現在時刻 %t', cnt: '件', removedNote: '公式の日程から削除された予定があり、参加予定から外しました(%n件): %t', hintPlus: '丸い「＋」を押すと参加予定に入ります。横にスクロールすると他の会場が見えます。★ は R&D のおすすめです。', legendBands: '左の時刻の帯: 青=自分の予定の時間、線=相手(%w)の予定の時間。「一緒」=同じ枠、「別行動」=重なる別の枠。', syncShort_ok_: '', syncShort_ok: '共有中', syncShort_pending: '未送信', syncShort_offline: '圏外', syncShort_error: '異常', syncShort_wait: '接続中', syncShort_off: '', duoIdle: '%w はいま予定なし・次は', nowLocal: '現地', nowJump: 'いまの位置へ移動',
+      whoTitle: 'あなたは誰ですか?', whoLead: '二人の予定を見分けるための印です(イニシャルだけ。この端末に記憶します)。あとからいつでも切り替えられます。', whoLater: '1人で使う(あとで決める)', whoSet: '%w として使います', whoBadgeAria: '自分は %w(押すと切り替え)', whoUnsetAria: '自分は誰か選ぶ', whoHow: '「＋ 参加」で参加予定に入ります。題を押すと全文・登壇者・公式リンクが開きます。時刻はブリュッセル現地時間です。',
+      roomTitle: '二人で共有', roomHint: '相手の予定をここに出すには、共有ルームを作って相手を招待します。', roomCreateShort: '共有ルームを作る', roomLead: 'F と N の予定を、その場で見せ合います。サーバーに保存されるのは、選んだセッションの番号と F / N の印だけです。', roomCreate: '共有ルームを作る', roomInvite: '招待リンクをコピー', roomSend: '招待リンクを送る', roomInviteHelp: 'リンクを知っている人は誰でもこのルームに入れます。二人以外には送らないでください。', roomLeave: 'この端末の共有をやめる', roomLeft: '共有をやめました(予定はこの端末に残ります)', roomNoServer: 'このブラウザには二人共有の設定がありません。設定リンクか招待リンクを開くと使えます(一人用ではそのまま使えます)。', epSwitchConfirm: '共有サーバーの場所が、いまのものと違うリンクです。切り替えると、予定の送り先が変わります。信頼できる相手のリンクのときだけ続けてください。切り替えますか?', roomSwitchConfirm: 'いまの共有ルームから、リンクの共有ルームへ切り替えます。よろしいですか?(いまの部屋の予定はこの端末に残りますが、もう同期されません)', setupDone: '二人共有の設定を取り込みました', syncDenied: 'アクセスコードが合いません。設定リンクか招待リンクを開き直してください。', roomJoined: '共有ルームに接続しました', copiedInvite: '招待リンクをコピーしました', roomYou: '自分',
+      syncOk: '同期済み', syncPending: '未送信', syncOffline: 'オフライン', syncError: '接続エラー', syncWait: '接続中', syncOff: '共有なし',
+      duoNone: '共有ルームを作るか、招待リンクを開くと、二人の予定がここに並びます。', duoEmpty: 'まだ誰も参加予定を選んでいません。', together: '一緒', apart: '別行動', onlyW: '%w だけ', duoNow: 'いまの二人', whoUsed: '相手の端末が使用中', duoStale: '通信できていません。相手の予定は %h 時点の内容です(現地時間)。',  duoAt: '%w はいま', duoNextOf: '%w は次', duoNothing: '予定なし', duoLead: '同じ枠なら「一緒」、重なる別の枠なら「別行動」です。',
+      menuTitle: 'メニュー', filtersTitle: '検索・絞り込み', showResults: '%n 件を見る', menuRecs: '★ おすすめ一覧を開く', helpTitle: '使い方・凡例', done: '閉じる', display: '表示', sheetClose: '閉じる',
+      privNote2: '共有ルームを使うときだけ、選んだセッションの番号と F / N の印が共有サーバー(Cloudflare)に送られます。', peerUpdated: '%w の予定が更新されました', peerAdded: '%w が %t を選びました', bandHelp: '時間割の帯: 青=自分の予定が決まっている時間、赤の斜線(⚠)=自分の予定どうしが重なっている時間、破線=相手の時間。時刻軸の「一緒」=同じ枠、「別行動」=重なる別の枠。決まった時間帯の、選んでいない他会場の枠は薄く表示します。', peerRemoved: '%w が %t を外しました', peerMany: '%w の予定が %n 件変わりました(%t ほか)', flowBtn: '二人の流れ', stNone: ''
     },
     en: {
       title: 'UnitedXR Europe 2026 Planner', subtitle: '7–9 Dec · Brussels (times are local)',
@@ -78,14 +87,23 @@
       expoBand: 'Expo & Playground open', lunch: 'Lunch', gridHint: 'Scroll sideways. Times are Brussels local time.', allHidden: 'More venues to the right',
       gcal: 'Add to Google Calendar', gcalHelp: 'To add many at once, use "Export to calendar (.ics)" above and import it in Google Calendar: Settings → Import & export → Import. (Google has no bulk-add URL.)', localNote: 'Brussels local time', local: 'Local', gcalAria: 'Add %t to Google Calendar (opens in a new tab)', jst: 'Japan time %r', jstShort: 'JST %r',
       recShort: 'Pick', recs: '★ Picks', recsTitle: 'R&D picks (%n)', recsLead: 'Sessions picked by the R&D team, grouped by day. Each highlight is limited to what the title, description and speakers say.', pickStarsDone: '★ Picks already selected', recsDay: '%d · %n', why: 'Highlight', onlyStarChip: '★ Picks only', legendRec: '★ R&D pick', legendSel: '✓ In my plan', legendWarn: '⚠ Clash / walking warning', legendLabel: 'Legend',
-      selected: 'Selected', conflictBadge: 'Clash', travelBadge: 'Walk'
+      selected: 'Selected', conflictBadge: 'Clash', travelBadge: 'Walk',
+      titleShort: 'UnitedXR 2026', allShort: 'All', navDuo: 'Together', navMine: 'My plan', navMenu: 'Menu', navAria: 'Switch view', duoTitle: 'Our plans',
+      now: 'Now', nowLive: 'Live', nowNext: 'Next', nowIn: 'in %u', nowTill: 'until %t', nowNone: 'Nothing planned next', nowEmpty: 'Pick sessions and the next one shows here', nowBefore: 'Starts in %d day(s)', nowAfter: 'The event has ended', nowBetween: 'Outside the event',
+      nowOutToast: 'Outside the event. It is %d %t in Brussels (event: 7–9 Dec)', nowLineAria: 'Current time in Brussels %t', cnt: '', removedNote: 'Sessions removed from the official agenda were dropped from your plan (%n): %t', hintPlus: 'Press the round "+" to add a session. Scroll sideways for other venues. ★ marks the R&D picks.', legendBands: 'Bands by the time axis: blue = your time, line = the other person (%w). "Together" = same session, "Apart" = overlapping different sessions.', syncShort_ok_: '', syncShort_ok: 'Synced', syncShort_pending: 'Unsent', syncShort_offline: 'Offline', syncShort_error: 'Error', syncShort_wait: '…', syncShort_off: '', duoIdle: '%w: nothing now · next', nowLocal: 'Local', nowJump: 'Jump to now',
+      whoTitle: 'Who are you?', whoLead: 'A mark to tell your two plans apart (initial only, remembered on this device). You can switch any time.', whoLater: 'Decide later', whoSet: 'Using as %w', whoBadgeAria: 'I am %w (press to switch)', whoUnsetAria: 'Choose who you are', whoHow: 'Press "Join" to add a session. Open a title for the full text, speakers and the official link. Times are Brussels local time.',
+      roomTitle: 'Share with each other', roomHint: 'To see the other person\'s plan here, create a shared room and invite them.', roomCreateShort: 'Create shared room', roomLead: 'See each other\'s plans live. Only the numbers of the sessions you pick and your F / N mark are stored on the server.', roomCreate: 'Create a shared room', roomInvite: 'Copy invite link', roomSend: 'Send invite link', roomInviteHelp: 'Anyone with the link can join this room. Send it to the two of you only.', roomLeave: 'Stop sharing on this device', roomLeft: 'Stopped sharing (your plan stays on this device)', roomNoServer: 'Sharing is not set up in this browser. Open a setup link or an invite link (solo use works as is).', epSwitchConfirm: 'This link points to a different sync server, so your plan would be sent elsewhere. Continue only if you trust the sender. Switch?', roomSwitchConfirm: 'Switch from the current shared room to the one in this link? (Your current plan stays on this device but will no longer sync.)', setupDone: 'Sharing is set up', syncDenied: 'The access code does not match. Open the setup or invite link again.', roomJoined: 'Connected to the shared room', copiedInvite: 'Invite link copied', roomYou: 'You',
+      syncOk: 'Synced', syncPending: 'Unsent', syncOffline: 'Offline', syncError: 'Connection error', syncWait: 'Connecting', syncOff: 'Not shared',
+      duoNone: 'Create a shared room or open an invite link to see both plans here.', duoEmpty: 'Nobody has picked sessions yet.', together: 'Together', apart: 'Apart', onlyW: 'Only %w', duoNow: 'Right now', whoUsed: 'In use on another device', duoStale: 'Not connected. The other plan is as of %h (local time).',  duoAt: '%w is at', duoNextOf: '%w next', duoNothing: 'Nothing planned', duoLead: 'The same session = together; overlapping different sessions = apart.',
+      menuTitle: 'Menu', filtersTitle: 'Search & filters', showResults: 'Show %n', menuRecs: 'Open the ★ picks list', helpTitle: 'Help & legend', done: 'Close', display: 'Display', sheetClose: 'Close',
+      privNote2: 'Only when you use a shared room, the numbers of your picked sessions and your F / N mark are sent to the sync server (Cloudflare).', peerUpdated: '%w updated their plan', peerAdded: '%w picked %t', bandHelp: 'Bands on the timetable: blue = your time is taken; red hatch (⚠) = your own sessions overlap; dashed = the other person\'s time. Time axis: "Together" = same session, "Apart" = different overlapping sessions. Sessions you have not picked in a taken slot are shown faded.', peerRemoved: '%w dropped %t', peerMany: '%w changed %n sessions (%t and more)', flowBtn: 'Our day', stNone: ''
     }
   };
   var WD = { ja: ['日', '月', '火', '水', '木', '金', '土'], en: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'] };
 
   var state = {
     lang: prefs.lang === 'en' ? 'en' : 'ja',
-    view: ['grid', 'list', 'recs', 'mine'].indexOf(prefs.view) >= 0 ? prefs.view : (narrowMQ.matches ? 'list' : 'grid'),
+    view: ['grid', 'list', 'recs', 'mine'].indexOf(prefs.view) >= 0 ? prefs.view : 'grid',
     day: 'all', tracks: [], room: 'all', q: '', onlyMine: false, onlyStar: false, showOps: true,
     theme: prefs.theme === 'light' || prefs.theme === 'dark' ? prefs.theme : 'auto', filtersOpen: false,
     introDismissed: !!prefs.introDismissed, openId: null
@@ -101,7 +119,142 @@
     return s;
   }
   function savePrefs() { C.savePrefs(store, { lang: state.lang, view: state.view, theme: state.theme, introDismissed: state.introDismissed }); }
-  function saveSel() { C.saveSelection(store, sel); }
+  function saveSel() { C.saveSelection(store, sel); if (who) { selby[who] = Array.from(sel); store.set(KEY_SELBY, JSON.stringify(selby)); } if (who && roomKey && canShare()) { getMeta().dirty = true; sync.editSeq++; saveMeta(); setStatus('pending'); pokeSync(); } }
+  // ---------- v2: 二人の共有・時計 ----------
+  var KEY_WHO = 'uxr26.who', KEY_ROOM = 'uxr26.room', KEY_META = 'uxr26.syncmeta', KEY_SELBY = 'uxr26.selby', KEY_PEER = 'uxr26.peer', KEY_ASKED = 'uxr26.whoAsked';
+  var PEOPLE = C.PEOPLE, ENDPOINT = '', CODE = '';
+  (function () { var e = C.extractSecrets('#ep=' + encodeURIComponent(store.get('uxr26.ep') || '') + '&code=' + encodeURIComponent(store.get('uxr26.code') || '')); ENDPOINT = e.ep || D.syncEndpoint || ''; CODE = e.code || ''; })();
+  function canShare() { return !!(ENDPOINT && CODE); }
+  function readJSON(k, d) { try { var v = JSON.parse(store.get(k) || 'null'); return v == null ? d : v; } catch (e) { return d; } }
+  var who = PEOPLE.indexOf(store.get(KEY_WHO)) >= 0 ? store.get(KEY_WHO) : null;
+  var roomKey = /^[A-Za-z0-9_-]{22,128}$/.test(store.get(KEY_ROOM) || '') ? store.get(KEY_ROOM) : null;
+  var meta = readJSON(KEY_META, {}); if (typeof meta !== 'object' || Array.isArray(meta)) meta = {};
+  var selby = readJSON(KEY_SELBY, {}); if (typeof selby !== 'object' || Array.isArray(selby)) selby = {};
+  var peer = { ids: new Set() };
+  (function () { var c = readJSON(KEY_PEER, null); if (c && c.me === who && Array.isArray(c.ids)) peer.ids = new Set(C.sanitizeIds(c.ids, known)); })();
+  var live = new Set(), lastBrowse = 'grid';
+  var sync = { people: null, lastOk: 0, gen: 0, status: 'off', rev: null, timer: null, busy: false, fails: 0, lastActive: Date.now(), editSeq: 0, hash: null, firstGet: true };
+  function otherOf(w) { return w === 'F' ? 'N' : 'F'; }
+  function localPeer() { return who ? new Set(C.sanitizeIds(selby[otherOf(who)] || [], known)) : new Set(); }   // 同じ端末で切り替えて使うときの、もう一人の予定
+  function roomOn() { return !!(roomKey && canShare()); }
+  function duoOn() { return !!(who && (roomOn() || localPeer().size > 0)); }
+  function getMeta() { if (!who) return { dirty: false, syncedT: 0 }; return meta[who] || (meta[who] = { dirty: false, syncedT: 0 }); }
+  function saveMeta() { store.set(KEY_META, JSON.stringify(meta)); }
+  function savePeer() { store.set(KEY_PEER, JSON.stringify({ me: who, ids: Array.from(peer.ids) })); }
+  function idsOf(w) { return w === who ? sel : peer.ids; }
+  function membership(s) { var o = {}; if (!duoOn()) return o; o[who] = sel.has(s.id); o[otherOf(who)] = peer.ids.has(s.id); return o; }
+  function pbs(s, withLabel) {
+    var m = membership(s), l = PEOPLE.filter(function (w) { return m[w]; });
+    if (!l.length) return null;
+    var both = l.length === 2, kids = l.map(function (w) { return h('span', { class: 'pb pb-' + w, 'aria-hidden': 'true', text: w }); });
+    if (withLabel && both) kids.push(h('span', { class: 'pb-t pb-both', 'aria-hidden': 'true', text: t('together') }));
+    return h('span', { class: 'pbs' + (both ? ' is-both' : ''), role: 'img', 'aria-label': both ? t('together') + ': ' + l.join(', ') : l[0] + ' ' + t('joined') }, kids);
+  }
+  function nowMs() { return Date.now(); }
+  function nowFor(ids) { return C.nowState(S, days, nowMs(), ids); }
+  function liveSet() { var a = nowFor(sel).ongoing, b = duoOn() ? nowFor(peer.ids).ongoing : []; return new Set(a.concat(b)); }
+
+  // ----- 同期(見えている間だけ、数秒おきに確認する) -----
+  function setStatus(st) { if (sync.status !== st) { var was = sync.status; sync.status = st; renderSync(); if (/offline|error/.test(st) !== /offline|error/.test(was) && state.openId == null && (state.view === 'grid' || state.sheet === 'flow')) render(); } }
+  function syncEnabled() { return !!(canShare() && roomKey); }
+  function syncInterval() { var base = Date.now() - sync.lastActive < 60000 ? 4000 : 10000; return sync.fails ? Math.min(30000, base * Math.pow(2, sync.fails)) : base; }
+  function schedule(ms) { clearTimeout(sync.timer); if (document.hidden || !syncEnabled()) return; sync.timer = setTimeout(syncTick, ms); }
+  function stopSync() { clearTimeout(sync.timer); sync.timer = null; sync.hash = null; sync.rev = null; }
+  function startSync() {
+    stopSync();
+    if (!syncEnabled()) { setStatus('off'); return; }
+    setStatus(getMeta().dirty ? 'pending' : 'wait');
+    var key = roomKey; sync.firstGet = true;
+    C.roomHash(key).then(function (hs) { if (key !== roomKey) return; sync.hash = hs; sync.rev = null; schedule(0); }, function () { setStatus('error'); });
+  }
+  function pokeSync() { sync.lastActive = Date.now(); schedule(400); }
+  function syncFail(r) {
+    sync.fails = Math.min(sync.fails + 1, 5); sync.denied = r.status === 401;
+    setStatus(getMeta().dirty ? 'pending' : (r.status === 0 ? 'offline' : 'error'));
+    schedule(r.status === 429 ? 30000 : syncInterval());
+  }
+  function syncTick() {
+    if (sync.busy || !syncEnabled() || !sync.hash || document.hidden) return;
+    sync.busy = true; var m = getMeta(), me = who, hs = sync.hash;
+    if (m.dirty) {
+      var seq = sync.editSeq, ids = Array.from(sel).sort(function (a, b) { return a - b; });
+      Sync.put(ENDPOINT, hs, me, ids, false, CODE).then(function (r) {
+        sync.busy = false; if (me !== who || hs !== sync.hash) { schedule(0); return; }
+        if (!r.ok) return syncFail(r);
+        sync.fails = 0; sync.denied = false; sync.lastOk = Date.now(); if (sync.editSeq === seq) m.dirty = false; m.syncedT = r.data.t || m.syncedT; sync.rev = null; saveMeta();
+        setStatus(m.dirty ? 'pending' : 'ok'); schedule(m.dirty ? 300 : 1500);
+      });
+      return;
+    }
+    Sync.get(ENDPOINT, hs, sync.rev, CODE).then(function (r) {
+      sync.busy = false; if (me !== who || hs !== sync.hash) { schedule(0); return; }
+      if (!r.ok) return syncFail(r);
+      sync.fails = 0; sync.lastOk = Date.now();
+      if (r.data.same) { setStatus(getMeta().dirty ? 'pending' : 'ok'); schedule(syncInterval()); return; }
+      sync.rev = r.data.rev; handleRemote(r.data.people || {});
+    });
+  }
+  function handleRemote(people) {
+    sync.people = people;
+    if (!who) { setStatus('off'); schedule(syncInterval()); if (state.sheet === 'who') renderSheet(); return; }
+    var m = getMeta(), changed = false, pw = otherOf(who), pr = people[pw];
+    var pids = pr && Array.isArray(pr.ids) ? C.sanitizeIds(pr.ids, known) : Array.from(localPeer());   // サーバーに相手の記録が無いときは、この端末にある分を使う
+    var dp = C.diffPeer(peer.ids, new Set(pids));
+    if (dp.added.length || dp.removed.length) {
+      var first = sync.firstGet; peer.ids = new Set(pids); savePeer(); changed = true; sync.lastActive = Date.now();
+      if (!first) announcePeer(pw, dp);
+    }
+    sync.firstGet = false;
+    var mine = people[who], remote = mine && Array.isArray(mine.ids) ? { ids: C.sanitizeIds(mine.ids, known), t: Number(mine.t) || 0 } : null;
+    var r = C.resolveSelection({ ids: Array.from(sel), dirty: m.dirty, syncedT: m.syncedT }, remote);
+    if (r.adopt) { sel = new Set(r.ids); C.saveSelection(store, sel); changed = true; }
+    if (r.push) m.dirty = true; else if (remote && remote.t > m.syncedT) m.syncedT = remote.t;
+    saveMeta();
+    if (changed) render();
+    setStatus(m.dirty ? 'pending' : 'ok'); schedule(m.dirty ? 100 : syncInterval());
+  }
+  function announcePeer(pw, dp) {
+    var n = dp.added.length + dp.removed.length, msg;
+    function lbl(id) { var s = byId[id]; return fmtShort(s.date) + ' ' + C.hhmm(s.start); }
+    if (n === 1) msg = t(dp.added.length ? 'peerAdded' : 'peerRemoved', { w: pw, t: lbl(dp.added.length ? dp.added[0] : dp.removed[0]) });
+    else msg = t('peerMany', { w: pw, n: n, t: lbl(dp.added.length ? dp.added[0] : dp.removed[0]) });
+    sync.flash = new Set(dp.added.concat(dp.removed));
+    var undo = $('toast').querySelector('.btn-undo');
+    if (state.sheet || (undo && !$('toast').hidden)) { say(msg); return; }   // 自分の「元に戻す」やシートを隠さない
+    toast(msg);
+  }
+  function setRoom(key, joined) {
+    var changedKey = key !== roomKey;
+    roomKey = key; store.set(KEY_ROOM, key || '');
+    if (changedKey) { peer.ids = new Set(); savePeer(); meta = {}; saveMeta(); sync.people = null; }
+    startSync(); render();
+    if (joined && who) toast(t('roomJoined'));
+    if (!who && !state.sheet) openSheet('who');
+  }
+  function leaveRoom() {
+    var old = roomKey; stopSync(); roomKey = null; store.set(KEY_ROOM, ''); peer.ids = new Set(); savePeer(); setStatus('off'); render();
+    toast(t('roomLeft'), function () { setRoom(old); });
+  }
+  function switchWho(w) {
+    if (w === who) return;
+    if (who) { selby[who] = Array.from(sel); store.set(KEY_SELBY, JSON.stringify(selby)); sel = new Set(C.sanitizeIds(selby[w] || [], known)); C.saveSelection(store, sel); }
+    who = w; store.set(KEY_WHO, w); peer.ids = localPeer(); savePeer(); sync.people = null;
+    stopSync(); startSync(); render();
+  }
+  function inviteUrl() { return location.href.split('#')[0] + '#room=' + roomKey + '&ep=' + encodeURIComponent(ENDPOINT) + '&code=' + CODE; }
+  function copyText(text, okMsg) {
+    function done(ok) { toast(ok ? okMsg : t('copyFail')); say(ok ? okMsg : t('copyFail')); }
+    function legacy() { var ta = h('textarea', { readonly: true, style: 'position:fixed;left:-9999px;top:0;font-size:16px' }); ta.value = text; document.body.appendChild(ta); ta.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} ta.remove(); done(ok); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { done(true); }, legacy); else legacy();
+  }
+  function renderSync() {
+    var el = $('sync'); if (!el) return;
+    if (!canShare() || !roomKey) { el.replaceChildren(); el.hidden = true; return; }
+    el.hidden = false;
+    var st = who ? sync.status : 'off', label = t({ ok: 'syncOk', pending: 'syncPending', offline: 'syncOffline', error: 'syncError', wait: 'syncWait', off: 'syncOff' }[st]);
+    el.replaceChildren(h('button', { type: 'button', class: 'sync-b', 'data-s': st, 'data-act': 'menu', 'aria-label': t('roomTitle') + ': ' + label }, h('i', { class: 'sync-dot', 'aria-hidden': 'true' }), h('span', { text: label }), h('em', { class: 'sync-s', 'aria-hidden': 'true', text: t('syncShort_' + st) })));
+  }
+
 
   // ---------- DOM ヘルパー(データは textContent だけで入れる) ----------
   function h(tag, attrs) {
@@ -134,6 +287,7 @@
     return long ? (state.lang === 'en' ? w + ' ' + p[2] + ' Dec' : p[1] + '月' + p[2] + '日(' + w + ')') : (state.lang === 'en' ? w + ' ' + p[2] + ' Dec' : p[1] + '/' + p[2] + '(' + w + ')');
   }
   function fmtRange(s) { return C.hhmm(s.start) + '–' + C.hhmm(s.end); }
+  function shortRoom(r) { var rl = roomLabel(r), q = rl.search(/[(（ ]/); return q > 0 ? rl.slice(0, q) : rl; }
   function where(s) { return s.room ? (bldShort(s.bld) + ' · ' + roomLabel(s.room)) : t('noRoom'); }
   function selected() { return S.filter(function (s) { return sel.has(s.id); }); }
 
@@ -157,7 +311,7 @@
   function toast(msg, undoFn) {
     var el = $('toast'); el.replaceChildren(h('span', { text: msg }));
     if (undoFn) el.appendChild(h('button', { type: 'button', class: 'btn-undo', text: t('undo'), onclick: function () { undoFn(); hideToast(); say(t('undone')); } }));
-    el.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(hideToast, undoFn ? 15000 : 7000);
+    el.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(hideToast, undoFn ? 15000 : 4000);
   }
   function hideToast() { $('toast').hidden = true; }
   function starIds() { return S.filter(function (s) { return s.star; }).map(function (s) { return s.id; }); }
@@ -179,7 +333,7 @@
   function setView(v) {
     state.view = v;
     if (v === 'grid' && state.day === 'all') state.day = 0;
-    savePrefs(); render(); window.scrollTo(0, 0);
+    savePrefs(); render();
   }
 
   // ---------- 一覧のカード ----------
@@ -211,10 +365,11 @@
   function card(s, analysis, o) {
     o = o || {};
     var on = sel.has(s.id), cf = analysis.conflicts[s.id], tv = analysis.travel[s.id];
-    return h('article', { class: 'card tr' + (s.star ? ' is-rec' : '') + (on ? ' is-sel' : '') + (s.ops ? ' is-ops' : '') + (cf ? ' has-conf' : ''), 'data-id': s.id, style: '--h:' + trackHue(s.track) },
+    var isLive = live.has(s.id);
+    return h('article', { class: 'card tr' + (s.star ? ' is-rec' : '') + (on ? ' is-sel' : '') + (s.ops ? ' is-ops' : '') + (cf ? ' has-conf' : '') + (isLive ? ' is-live' : ''), 'data-id': s.id, style: '--h:' + trackHue(s.track) },
       h('div', { class: 'time' }, h('span', { class: 'time-r', text: fmtRange(s) }), h('span', { class: 'time-d', text: t('local') + ' · ' + t('min', { n: s.end - s.start }) }), h('span', { class: 'time-j', text: t('jstShort', { r: C.jstRange(s.start, s.end, state.lang) }) })),
       h('div', { class: 'cbody' },
-        h('div', { class: 'meta' }, trackChip(s), h('span', { class: 'room', text: where(s) }), badges(s)),
+        h('div', { class: 'meta' }, trackChip(s), h('span', { class: 'room', text: where(s) }), isLive ? h('span', { class: 'badge b-live', text: t('nowLive') }) : null, badges(s), pbs(s, true)),
         h('h3', { class: 'ctitle' }, h('button', { type: 'button', class: 'open', 'data-act': 'open', 'data-id': s.id, text: title(s), lang: state.lang === 'en' ? 'en' : 'ja' })),
         h('p', { class: 'ctitle2', lang: state.lang === 'en' ? 'ja' : 'en', text: title2(s) }),
         whyEl(s),
@@ -229,11 +384,18 @@
     var root = h('div', { class: 'list' });
     root.appendChild(h('p', { class: 'result-count', 'aria-live': 'polite', text: t('countOf', { n: list.length }) }));
     if (!list.length) return emptyBlock(root, t('none'), t('noneHint'));
-    var cur = -1, sec;
-    C.sortSessions(list).forEach(function (s) {
-      if (s.day !== cur) { cur = s.day; sec = h('section', { class: 'day-sec', 'aria-labelledby': 'dh' + s.day }, h('h2', { class: 'day-h', id: 'dh' + s.day, text: fmtDate(days[s.day], true) })); root.appendChild(sec); }
+    var cur = -1, sec, ns = nowFor(sel), markerDone = false;
+    function marker() { return h('div', { class: 'now-marker', role: 'separator', 'aria-label': t('nowLineAria', { t: C.hhmm(ns.info.min) }) }, h('span', { class: 'now-tag', text: C.hhmm(ns.info.min) }), h('i', {})); }
+    var sorted = C.sortSessions(list);
+    sorted.forEach(function (s, i) {
+      if (s.day !== cur) {
+        if (!markerDone && sec && ns.phase === 'during' && cur === ns.dayIdx) { sec.appendChild(marker()); markerDone = true; }
+        cur = s.day; sec = h('section', { class: 'day-sec', 'aria-labelledby': 'dh' + s.day }, h('h2', { class: 'day-h', id: 'dh' + s.day, text: fmtDate(days[s.day], true) })); root.appendChild(sec);
+      }
+      if (!markerDone && ns.phase === 'during' && s.day === ns.dayIdx && s.start > ns.info.min && !s.ops) { sec.appendChild(marker()); markerDone = true; }
       sec.appendChild(card(s, analysis));
     });
+    if (!markerDone && sec && ns.phase === 'during' && cur === ns.dayIdx) sec.appendChild(marker());
     return root;
   }
   function emptyBlock(root, a, b) { root.appendChild(h('div', { class: 'empty' }, h('p', { class: 'empty-t', text: a }), b ? h('p', { text: b }) : null, h('p', {}, h('button', { type: 'button', class: 'btn', 'data-fk': 'empty-clear', onclick: resetFilters, text: t('clear') })))); return root; }
@@ -244,7 +406,7 @@
     var day = state.day === 'all' ? 0 : state.day;
     var items = list.filter(function (s) { return s.day === day; });
     var root = h('div', { class: 'gridwrap' });
-    root.appendChild(h('p', { class: 'result-count', 'aria-live': 'polite', text: fmtDate(days[day], true) + ' · ' + t('countOf', { n: items.filter(function (s) { return !s.ops; }).length }) }));
+    root.appendChild(h('p', { class: 'result-count sr-only', 'aria-live': 'polite', text: fmtDate(days[day], true) + ' · ' + t('countOf', { n: items.filter(function (s) { return !s.ops; }).length }) }));
     var rooms = D.rooms.filter(function (r) { return items.some(function (s) { return s.room === r; }); });
     if (!items.length || !rooms.length) return emptyBlock(root, t('none'), t('noneHint'));
     var min = Math.floor(Math.min.apply(null, items.map(function (s) { return s.start; })) / 60) * 60;
@@ -253,16 +415,36 @@
     var laneMax = {}; rooms.forEach(function (r) { laneMax[r] = Math.max.apply(null, C.assignLanes(items.filter(function (s) { return s.room === r && !s.ops; }), MIN_DUR).map(function (p) { return p.lanes; }).concat([1])); });
     var cols = '56px ' + rooms.map(function (r) { return 'minmax(' + (laneMax[r] > 1 ? 300 : 184) + 'px,' + laneMax[r] + 'fr)'; }).join(' ');
     var minW = 56 + rooms.reduce(function (a, r) { return a + (laneMax[r] > 1 ? 300 : 184); }, 0);
+    var duo = duoOn(), pw = duo ? otherOf(who) : null, dayS = S.filter(function (s) { return s.day === day; });
+    var peerToday = duo ? dayS.filter(function (s) { return !s.ops && peer.ids.has(s.id); }) : [];
+    if (duo && roomOn() && (!sync.lastOk || Date.now() - sync.lastOk > 60000 || sync.status === 'offline' || sync.status === 'error')) root.classList.add('peer-stale');
+    if (duo && (sync.status === 'offline' || sync.status === 'error')) { root.appendChild(h('p', { class: 'duo-stale', role: 'status', text: t('duoStale', { h: sync.lastOk ? C.hhmm(C.brusselsParts(sync.lastOk).min) : '--:--' }) })); }
+    if (who && !roomOn() && canShare() && !localPeer().size) root.appendChild(h('div', { class: 'room-hint' }, h('span', { text: t('roomHint') }), h('button', { type: 'button', class: 'btn btn-primary', 'data-act': 'menu', text: t('roomCreateShort') })));
+    if (!sel.size) root.appendChild(h('p', { class: 'hint-line', text: t('hintPlus') }));
+    else if ((duo || peerToday.length) && store.get('uxr26.legendOff') !== '1') root.appendChild(h('p', { class: 'hint-line' }, h('span', { text: t('legendBands', { w: pw || '' }) }), h('button', { type: 'button', class: 'hint-x', 'data-act': 'legendoff', 'aria-label': t('introClose'), text: '✕' })));
     var head = h('div', { class: 'tt-head', style: 'grid-template-columns:' + cols }, h('div', { class: 'tt-corner' }));
     rooms.forEach(function (r) {
       var b = items.filter(function (s) { return s.room === r; })[0].bld;
       var rl = roomLabel(r), pi = rl.search(/[(（]/), main = pi > 0 ? rl.slice(0, pi) : rl, subr = pi > 0 ? rl.slice(pi) : '';
-      head.appendChild(h('div', { class: 'tt-room' }, h('b', { text: main }), subr ? h('span', { class: 'tt-sub', text: subr }) : null, h('small', { text: bldShort(b) })));
+      var pn = peerToday.filter(function (s) { return s.room === r; }).length;
+      head.appendChild(h('div', { class: 'tt-room', title: rl + ' — ' + bldShort(b) }, h('b', { text: main }),
+        pn ? h('span', { class: 'tt-peer', role: 'img', 'aria-label': pw + ' ' + t('joined') + ' ' + pn }, h('span', { class: 'pb pb-' + pw, 'aria-hidden': 'true', text: pw }), h('span', { 'aria-hidden': 'true', text: pn + t('cnt') })) : null));
     });
     var axis = h('div', { class: 'tt-axis', style: 'height:' + H + 'px' });
     for (var m = min; m < max; m += 60) axis.appendChild(h('span', { style: 'top:' + ((m - min) * PX) + 'px', text: C.hhmm(m) }));
     var body = h('div', { class: 'tt-body', style: 'height:' + H + 'px;--hr:' + (60 * PX) + 'px' });
     var bodyGrid = h('div', { class: 'tt-cols', style: 'grid-template-columns:' + cols });
+    var bands = C.busyBands(dayS, sel, duo ? peer.ids : [], day), mineBands = bands.filter(function (b) { return b.kind !== 'peer'; });
+    bands = bands.filter(function (b) { return b.end > min && b.start < max; }).map(function (b) { return { start: Math.max(b.start, min), end: Math.min(b.end, max), kind: b.kind, ids: b.ids }; }); mineBands = bands.filter(function (b) { return b.kind !== 'peer'; });
+    bands.forEach(function (b) {
+      var top = (b.start - min) * PX, hh = Math.max(b.end - b.start, MIN_DUR) * PX, hasM = b.kind !== 'peer', hasP = b.kind === 'peer' || b.kind === 'together' || b.kind === 'apart';
+      axis.appendChild(h('div', { class: 'ax-band', 'aria-hidden': 'true', style: 'top:' + top + 'px;height:' + hh + 'px' },
+        hasM ? h('i', { class: 'ax-bar ax-mine' + (b.kind === 'clash' ? ' is-clash' : '') }) : null, hasP ? h('i', { class: 'ax-bar ax-peer pc-' + pw }) : null,
+        b.kind === 'peer' ? h('span', { class: 'pb pb-' + pw + ' ax-pb', text: pw }) : b.kind === 'mine' ? null : h('span', { class: 'ax-tag k-' + b.kind, text: b.kind === 'together' ? t('together') : b.kind === 'apart' ? t('apart') : '⚠' })));
+    });
+    bands.forEach(function (b) {
+      body.appendChild(h('div', { class: 'row-band rb-' + b.kind + (pw ? ' pc-' + pw : ''), 'aria-hidden': 'true', style: 'top:' + ((b.start - min) * PX) + 'px;height:' + (Math.max(b.end - b.start, MIN_DUR) * PX) + 'px' }));
+    });
     bodyGrid.appendChild(axis);
     items.filter(function (s) { return s.ops && !s.room; }).forEach(function (s) {
       body.appendChild(h('div', { class: 'band band-all', style: 'top:' + ((s.start - min) * PX) + 'px;height:' + ((s.end - s.start) * PX) + 'px', 'aria-hidden': 'true' }, h('span', { text: title(s) + ' ' + fmtRange(s) })));
@@ -276,10 +458,17 @@
       C.assignLanes(inRoom.filter(function (s) { return !s.ops; }), MIN_DUR).forEach(function (p) {
         var s = p.s, on = sel.has(s.id), cf = analysis.conflicts[s.id], tv = analysis.travel[s.id];
         var hgt = Math.max(s.end - s.start, MIN_DUR) * PX - 2;
-        col.appendChild(h('div', { class: 'slot tr' + (s.star ? ' is-rec' : '') + (on ? ' is-sel' : '') + (cf ? ' has-conf' : '') + (tv ? ' has-travel' : '') + (hgt < 52 ? ' tight1' : hgt < 70 ? ' tight' : '') + (p.lanes > 1 ? ' lanes' : ''), 'data-id': s.id,
+        var isLive = live.has(s.id), st = duo ? C.slotState(s.id, sel, peer.ids) : (on ? 'mine' : 'none'), stTxt = null, away = false;
+        var chip = duo && st !== 'peer' && st !== 'together' && hgt < 70 && p.lanes === 1 && C.peerAt(s, dayS, peer.ids).length > 0;
+        if (duo && hgt >= 70 && p.lanes === 1) {
+          if (st === 'together') stTxt = t('together');
+          else { var pa = C.peerAt(s, dayS, peer.ids); if (pa.length) { var rl2 = roomLabel(pa[0].room), q2 = rl2.search(/[(（]/); stTxt = pw + ' → ' + C.hhmm(pa[0].start) + ' ' + (q2 > 0 ? rl2.slice(0, q2) : rl2) + (pa.length > 1 ? ' +' + (pa.length - 1) : ''); away = true; } }
+        }
+        col.appendChild(h('div', { class: 'slot tr' + (duo && st === 'together' ? ' st-together' : '') + (duo && st === 'peer' ? ' st-peer pc-' + pw : '') + (stTxt ? ' has-st' : '') + (!on && st !== 'peer' && !s.star && mineBands.some(function (b) { return s.start < b.end && b.start < s.end; }) ? ' dim' : '') + (sync.flash && sync.flash.has(s.id) ? ' peer-new' : '') + (s.star ? ' is-rec' : '') + (on ? ' is-sel' : '') + (isLive ? ' is-live' : '') + (cf ? ' has-conf' : '') + (tv ? ' has-travel' : '') + (hgt < 52 ? ' tight1' : hgt < 70 ? ' tight' : '') + (p.lanes > 1 ? ' lanes' : ''), 'data-id': s.id,
           style: 'top:' + ((s.start - min) * PX) + 'px;height:' + hgt + 'px;left:calc(' + (p.lane * 100 / p.lanes) + '% + 2px);width:calc(' + (100 / p.lanes) + '% - 4px);--h:' + trackHue(s.track) },
           h('button', { type: 'button', class: 'slot-open', 'data-act': 'open', 'data-id': s.id },
-            h('span', { class: 'slot-t' }, s.star ? h('span', { class: 'rec-mark', text: (hgt >= 60 && p.lanes === 1) ? '★ ' + t('recShort') : '★' }) : null, C.hhmm(s.start) + (hgt >= 60 ? '–' + C.hhmm(s.end) : ''), (cf || tv) ? h('span', { class: 'warn-mark', text: '⚠' }) : null),
+            h('span', { class: 'slot-t' }, s.star ? h('span', { class: 'rec-mark', text: (hgt >= 60 && p.lanes === 1) ? '★ ' + t('recShort') : '★' }) : null, isLive ? h('span', { class: 'live-mark', 'aria-hidden': 'true', text: '●' }) : null, isLive ? h('span', { class: 'sr-only', text: t('nowLive') + ' ' }) : null, C.hhmm(s.start) + (hgt >= 60 ? '–' + C.hhmm(s.end) : ''), (cf || tv) ? h('span', { class: 'warn-mark', text: '⚠' }) : null, pbs(s, false), chip ? h('span', { class: 'away-chip', text: pw + '→' }) : null),
+            stTxt ? h('span', { class: 'slot-st' + (away ? ' away' : ''), text: stTxt }) : null,
             h('span', { class: 'slot-n', lang: state.lang === 'en' ? 'en' : 'ja', text: title(s) })),
           h('button', { type: 'button', class: 'tog tog-mini', 'data-act': 'tog', 'data-id': s.id, 'aria-pressed': on ? 'true' : 'false', 'aria-label': t('joinAria') + ': ' + title(s) },
             h('span', { class: 'tog-mark', 'aria-hidden': 'true', text: on ? '✓' : '＋' }))));
@@ -287,9 +476,13 @@
       bodyGrid.appendChild(col);
     });
     body.appendChild(bodyGrid);
+    var ns = nowFor(sel);
+    if (ns.phase === 'during' && ns.dayIdx === day && ns.info.min >= min && ns.info.min <= max) {
+      var I = ns.info;
+      body.appendChild(h('div', { class: 'now-line', 'data-min0': String(min), role: 'separator', 'aria-label': t('nowLineAria', { t: C.hhmm(I.min) }), style: 'top:' + ((I.min + I.sec / 60 - min) * PX) + 'px' }, h('span', { class: 'now-tag', text: C.hhmm(I.min) })));
+    }
     var tt = h('div', { class: 'tt', style: 'min-width:' + minW + 'px' }, head, body);
-    root.appendChild(h('div', { class: 'tt-scroll', id: 'ttScroll', tabindex: '0', role: 'region', 'aria-label': t('grid') + ' ' + fmtDate(days[day], true) }, tt));
-    root.appendChild(h('p', { class: 'grid-hint', text: t('gridHint') }));
+    root.appendChild(h('div', { class: 'tt-scroll', role: 'group', 'aria-label': t('grid') + ' ' + fmtDate(days[day], true) }, tt));
     return root;
   }
 
@@ -382,7 +575,7 @@
         h('span', { class: 'd-label', text: t('detail') }),
         h('button', { type: 'button', class: 'icon-btn d-close', 'data-act': 'close', 'aria-label': t('close'), text: '✕', id: 'dClose' })),
       h('div', { class: 'd-scroll', id: 'dScroll' },
-        h('div', { class: 'meta' }, trackChip(s), badges(s)),
+        h('div', { class: 'meta' }, trackChip(s), badges(s), pbs(s, true)),
         h('h2', { class: 'd-title', id: 'dTitle', lang: state.lang === 'en' ? 'en' : 'ja', text: title(s) }),
         h('p', { class: 'd-title2', lang: state.lang === 'en' ? 'ja' : 'en', text: title2(s) }),
         h('dl', { class: 'facts' },
@@ -407,85 +600,252 @@
   }
   function closeDetail(fromPop) {
     if (state.openId == null) return;
-    if (pushed) { pushed = false; if (!fromPop) { try { ignorePops++; history.back(); } catch (e) { ignorePops--; } } }
+    dropHistory(fromPop);
     var id = state.openId; state.openId = null;
     $('drawer').hidden = true; $('scrim').hidden = true; document.body.classList.remove('lock'); setInert(false);
     var back = document.querySelector('[data-act="open"][data-id="' + id + '"]') || lastOpener;
     if (back && document.contains(back)) back.focus(); else $('main').focus();
   }
-  function setInert(on) { ['hd', 'bar', 'main', 'ft', 'shareBanner', 'intro', 'fab'].forEach(function (id) { var e = $(id); if (e) { if (on) e.setAttribute('inert', ''); else e.removeAttribute('inert'); } }); }
+  function setInert(on) { ['hd', 'main', 'nav'].forEach(function (id) { var e = $(id); if (e) { if (on) e.setAttribute('inert', ''); else e.removeAttribute('inert'); } }); }
   function stepDetail(dir) {
     var i = visibleOrder.indexOf(state.openId) + dir; if (i < 0 || i >= visibleOrder.length) return;
     state.openId = visibleOrder[i]; renderDrawer(); $('dScroll').scrollTop = 0;
     var b = document.querySelector('#drawer [data-act="' + (dir < 0 ? 'prev' : 'next') + '"]'); (b && !b.disabled ? b : $('dClose')).focus();
   }
 
-  // ---------- 上のバー ----------
+  // ---------- 上の部分(ヘッダー・日付・いま)と下のナビ ----------
   var searchInput;
-  function seg(label, pressed, onclick, extra, fk) { return h('button', { type: 'button', 'data-fk': fk, class: 'seg' + (extra ? ' ' + extra : ''), 'aria-pressed': pressed ? 'true' : 'false', onclick: onclick, text: label }); }
-  function activeFilterCount() { return (state.tracks.length ? 1 : 0) + (state.room !== 'all' ? 1 : 0) + (state.onlyMine ? 1 : 0) + (state.showOps ? 0 : 1); }
+  var ICON = {
+    grid: '<path d="M4 5h16v14H4zM4 10h16M10 5v14"/>', list: '<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>',
+    duo: '<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 19c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 1.5 6 4.5"/>',
+    mine: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4M9 15l2 2 4-4"/>', menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+    now: '<circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>',
+    search: '<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>'
+  };
+  function icon(name) { var sp = h('span', { class: 'ico', 'aria-hidden': 'true' }); sp.innerHTML = '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">' + ICON[name] + '</svg>'; return sp; }
+  function activeFilterCount() { return (state.tracks.length ? 1 : 0) + (state.room !== 'all' ? 1 : 0) + (state.onlyMine ? 1 : 0) + (state.onlyStar ? 1 : 0) + (state.showOps ? 0 : 1) + (state.q.trim() ? 1 : 0); }
   function resetFilters() { state.tracks = []; state.room = 'all'; state.onlyMine = false; state.onlyStar = false; state.showOps = true; state.q = ''; searchInput.value = ''; render(); }
-  function renderBar() {
-    var bar = $('bar'), nStars = S.filter(function (s) { return s.star; }).length;
-    var tabs = h('div', { class: 'tabs', role: 'group', 'aria-label': t('viewLabel') });
-    [['grid', t('grid')], ['list', t('list')], ['recs', t('recs') + ' ' + nStars], ['mine', t('mine') + ' ' + sel.size]].forEach(function (x) {
-      tabs.appendChild(h('button', { type: 'button', class: 'tab', 'aria-pressed': state.view === x[0] ? 'true' : 'false', 'data-fk': 'view-' + x[0], onclick: function () { setView(x[0]); } }, x[1] + ''));
-    });
-    var row1 = h('div', { class: 'row r1' }, tabs);
-    var kids = [row1];
-    var dayseg = null;
-    if (state.view !== 'mine' && state.view !== 'recs') {
-      dayseg = h('div', { class: 'daysegs', role: 'group', 'aria-label': t('dayLabel') });
-      if (state.view !== 'grid') dayseg.appendChild(seg(t('allDays'), state.day === 'all', function () { state.day = 'all'; render(); }, '', 'day-all'));
-      days.forEach(function (d, i) { dayseg.appendChild(seg(fmtDate(d), state.day === i, function () { state.day = i; render(); }, '', 'day-' + i)); });
-      row1.appendChild(dayseg);
-      var trackBox = h('div', { class: 'chips', role: 'group', 'aria-label': t('tracks') });
-      D.tracks.forEach(function (tr) {
-        trackBox.appendChild(h('button', { type: 'button', class: 'chip tr', 'data-fk': 'trk-' + trackIdx(tr), style: '--h:' + trackHue(tr), 'aria-pressed': state.tracks.indexOf(tr) >= 0 ? 'true' : 'false',
-          onclick: function () { var i = state.tracks.indexOf(tr); if (i >= 0) state.tracks.splice(i, 1); else state.tracks.push(tr); render(); } }, h('i', { class: 'dot', 'aria-hidden': 'true' }), trackLabel(tr)));
-      });
-      var roomSel = h('select', { id: 'roomSel', 'data-fk': 'room', class: 'sel', onchange: function () { state.room = this.value; render(); } }, h('option', { value: 'all', text: t('allRooms') }),
-        D.rooms.map(function (r) { return h('option', { value: r, text: roomLabel(r), selected: state.room === r }); }));
-      roomSel.value = state.room;
-      var tg = function (key, label) { return h('label', { class: 'check' }, h('input', { type: 'checkbox', 'data-fk': 'chk-' + key, checked: state[key], onchange: function () { state[key] = this.checked; render(); } }), h('span', { text: label })); };
-      var n = activeFilterCount();
-      var det = h('details', { class: 'filters', ontoggle: function () { state.filtersOpen = this.open; } },
-        h('summary', { text: n ? t('filtersActive', { n: n }) : t('filters') }),
-        h('div', { class: 'fl-body' }, h('p', { class: 'fl-l', text: t('tracks') }), trackBox,
-          h('div', { class: 'fl-row' }, h('label', { for: 'roomSel', class: 'fl-l', text: t('room') }), roomSel),
-          h('div', { class: 'fl-row checks' }, tg('onlyMine', t('onlyMine')), tg('showOps', t('showOps'))),
-          h('button', { type: 'button', 'data-fk': 'reset', class: 'btn btn-quiet', onclick: resetFilters, text: t('clear') })));
-      if (state.filtersOpen) det.setAttribute('open', '');
-      var sw = h('div', { class: 'searchwrap' }, h('label', { for: 'q', class: 'sr-only', text: t('search') }), searchInput);
-      searchInput.placeholder = t('searchPh');
-      kids.push(h('div', { class: 'row r3' }, sw, h('button', { type: 'button', class: 'chip chip-rec', 'data-fk': 'chk-onlyStar', 'aria-pressed': state.onlyStar ? 'true' : 'false', onclick: function () { state.onlyStar = !state.onlyStar; render(); }, text: t('onlyStarChip') }), det, h('button', { type: 'button', class: 'btn btn-star', 'data-act': 'stars', 'aria-disabled': starsDone() ? 'true' : null, text: starsLabel(nStars) })));
+  function seg(label, pressed, onclick, extra, fk) { return h('button', { type: 'button', 'data-fk': fk, class: 'seg' + (extra ? ' ' + extra : ''), 'aria-pressed': pressed ? 'true' : 'false', onclick: onclick, text: label }); }
+  function fmtShort(date) { var p = date.split('-').map(Number); return p[1] + '/' + p[2]; }
+
+  function renderNav() {
+    var nav = $('nav'), items = [['grid', t('grid')], ['list', t('list')], ['mine', t('navMine')], ['menu', t('navMenu')]];
+    nav.setAttribute('aria-label', t('navAria'));
+    nav.replaceChildren.apply(nav, items.map(function (x) {
+      var cur = x[0] === 'menu' ? state.sheet === 'menu' : state.view === x[0];
+      return h('button', { type: 'button', class: 'nav-b', 'data-fk': 'nav-' + x[0], 'aria-current': cur && x[0] !== 'menu' ? 'page' : null, 'aria-pressed': x[0] === 'menu' ? (cur ? 'true' : 'false') : null, 'aria-haspopup': x[0] === 'menu' ? 'dialog' : null,
+        onclick: function () { if (x[0] === 'menu') openSheet('menu', this); else setView(x[0]); } },
+        icon(x[0]), h('span', { class: 'nav-l', text: x[1] }), x[0] === 'mine' && sel.size ? h('span', { class: 'nav-n', text: String(sel.size), 'aria-label': t('mineN', { n: sel.size }) }) : null);
+    }));
+  }
+  function renderDayBar() {
+    var b = $('dayBar'), show = state.view === 'grid' || state.view === 'list';
+    b.hidden = !show; if (!show) { b.replaceChildren(); return; }
+    var today = nowFor(sel), kids = [];
+    function chip(val, big, small, aria) {
+      return h('button', { type: 'button', class: 'dchip' + (today.dayIdx === val ? ' is-today' : ''), 'data-fk': 'day-' + val, 'aria-pressed': state.day === val ? 'true' : 'false', 'aria-label': aria,
+        onclick: function () { state.day = val; render(); } }, h('b', { text: big }), small ? h('small', { text: small }) : null);
     }
-    bar.replaceChildren.apply(bar, kids);
+    if (state.view !== 'grid') kids.push(chip('all', t('allShort'), '', t('allDays')));
+    days.forEach(function (d, i) { var p = d.split('-').map(Number), w = WD[state.lang][new Date(Date.UTC(p[0], p[1] - 1, p[2])).getUTCDay()]; kids.push(chip(i, p[1] + '/' + p[2], w, fmtDate(d, true))); });
+    b.replaceChildren(h('div', { class: 'dchips', role: 'group', 'aria-label': t('dayLabel') }, kids));
+  }
+  function buildNowStrip() {
+    var el = $('nowStrip');
+    el.replaceChildren(h('button', { type: 'button', class: 'now-b', 'data-act': 'now', 'data-fk': 'now' },
+      h('span', { class: 'now-l' }, icon('now'), h('b', { class: 'now-k' }), h('small', { class: 'now-z' }), h('b', { class: 'now-t' })),
+      h('span', { class: 'now-mid' }), h('span', { class: 'now-r' })),
+      h('button', { type: 'button', class: 'flow-b', 'data-act': 'flow', 'data-fk': 'flow', hidden: true }));
+  }
+  function renderNow() {
+    var el = $('nowStrip'); if (!el.firstChild) buildNowStrip();
+    var ns = nowFor(sel), I = ns.info, mid = '', right = '', btn = el.firstChild;
+    function q(c) { return btn.querySelector('.' + c); }
+    if (ns.ongoing.length) { var o = byId[ns.ongoing[0]]; mid = t('nowLive') + ' ' + title(o); right = t('nowTill', { t: C.hhmm(o.end) }); }
+    else if (ns.next) {
+      var n = byId[ns.next.id]; mid = t('nowNext') + ' ' + (n.date === I.date ? '' : fmtShort(n.date) + ' ') + C.hhmm(n.start);
+      right = t('nowIn', { u: C.fmtUntil(ns.next.mins, state.lang) });
+    } else if (ns.phase === 'before') { var dd = C.dayDiff(I.date, days[0]); mid = t('nowBefore', { d: dd }); }
+    else if (ns.phase === 'after') mid = t('nowAfter');
+    else mid = sel.size ? t('nowNone') : t('nowEmpty');
+    el.classList.toggle('is-off', ns.phase !== 'during');
+    var fb = el.querySelector('.flow-b'); fb.hidden = !duoOn(); fb.replaceChildren(h('span', { class: 'pbs', 'aria-hidden': 'true' }, h('span', { class: 'pb pb-F', text: 'F' }), h('span', { class: 'pb pb-N', text: 'N' })), h('span', { text: t('flowBtn') })); fb.setAttribute('aria-haspopup', 'dialog'); fb.setAttribute('aria-label', t('flowBtn')); fb.title = t('flowBtn');
+    q('now-k').textContent = ns.phase === 'during' ? t('now') : fmtShort(I.date); q('now-z').textContent = t('nowLocal'); q('now-t').textContent = C.hhmm(I.min);
+    q('now-mid').textContent = mid; q('now-r').textContent = right;
+    btn.setAttribute('aria-label', t('nowLineAria', { t: C.hhmm(I.min) }) + '. ' + mid + (right ? ' ' + right : ''));
+  }
+  function renderChrome() {
+    $('h1').textContent = t('titleShort'); $('skip').textContent = t('skip');
+    if (state.theme === 'auto') document.documentElement.removeAttribute('data-theme'); else document.documentElement.setAttribute('data-theme', state.theme);
+    var n = activeFilterCount(), whoBtn = who
+      ? h('span', { class: 'pb pb-' + who, 'aria-hidden': 'true', text: who })
+      : h('span', { class: 'pb pb-unset', 'aria-hidden': 'true', text: '?' });
+    whoBtn = h('span', { class: 'who-pill', 'aria-hidden': 'true' }, whoBtn, h('i', { class: 'caret' }));
+    $('hdTools').replaceChildren(
+      h('button', { type: 'button', class: 'hd-btn', 'data-act': 'filters', 'data-fk': 'filters', 'aria-label': t('filtersTitle') + (n ? ' (' + n + ')' : '') }, icon('search'), n ? h('span', { class: 'hd-n', text: String(n), 'aria-hidden': 'true' }) : null),
+      h('button', { type: 'button', class: 'hd-btn hd-who', 'data-act': 'who', 'data-fk': 'who', 'aria-label': who ? t('whoBadgeAria', { w: who }) : t('whoUnsetAria') }, whoBtn));
+    renderSync(); renderDayBar(); renderNow(); renderNav(); renderShareBanner();
   }
 
+  // ---------- シート(検索・メニュー・自分は誰か) ----------
+  function sheetFrame(title, body) {
+    return [h('div', { class: 'd-top' }, h('span', { class: 'd-label sh-title', id: 'sTitle', text: title }), h('button', { type: 'button', class: 'icon-btn d-close', 'data-act': 'sclose', 'aria-label': t('sheetClose'), text: '✕', id: 'sheetClose' })),
+      h('div', { class: 'd-scroll sh-scroll', id: 'sScroll' }, body)];
+  }
+  function usedNote(w) {
+    var rec = sync.people && sync.people[w]; if (!rec || w === who || !(rec.ids || []).length) return null;
+    return h('small', { text: t('whoUsed') });
+  }
+  function whoPicker(compact) {
+    var row = h('div', { class: 'who-row', role: 'group', 'aria-label': t('whoTitle') });
+    PEOPLE.forEach(function (w) {
+      row.appendChild(h('button', { type: 'button', class: 'who-opt', 'data-act': 'setwho', 'data-who': w, 'data-fk': 'who-' + w, 'aria-pressed': who === w ? 'true' : 'false' }, h('span', { class: 'pb pb-' + w + ' pb-lg', 'aria-hidden': 'true', text: w }), h('span', { class: 'wo-t' }, h('span', { text: w }), usedNote(w))));
+    });
+    return row;
+  }
+  function filtersBody() {
+    var trackBox = h('div', { class: 'chips', role: 'group', 'aria-label': t('tracks') });
+    D.tracks.forEach(function (tr) {
+      trackBox.appendChild(h('button', { type: 'button', class: 'chip tr', 'data-fk': 'trk-' + trackIdx(tr), style: '--h:' + trackHue(tr), 'aria-pressed': state.tracks.indexOf(tr) >= 0 ? 'true' : 'false',
+        onclick: function () { var i = state.tracks.indexOf(tr); if (i >= 0) state.tracks.splice(i, 1); else state.tracks.push(tr); render(); } }, h('i', { class: 'dot', 'aria-hidden': 'true' }), trackLabel(tr)));
+    });
+    var roomSel = h('select', { id: 'roomSel', 'data-fk': 'room', class: 'sel', onchange: function () { state.room = this.value; render(); } }, h('option', { value: 'all', text: t('allRooms') }),
+      D.rooms.map(function (r) { return h('option', { value: r, text: roomLabel(r) }); }));
+    roomSel.value = state.room;
+    var tg = function (key, label) { return h('label', { class: 'check' }, h('input', { type: 'checkbox', 'data-fk': 'chk-' + key, checked: state[key], onchange: function () { state[key] = this.checked; render(); } }), h('span', { text: label })); };
+    searchInput.placeholder = t('searchPh');
+    var cnt = (state.view === 'mine' || state.view === 'recs') ? currentList().length : currentOrder().length;
+    return [h('div', { class: 'searchwrap' }, h('label', { for: 'q', class: 'sr-only', text: t('search') }), searchInput),
+      h('p', { class: 'fl-l', text: t('tracks') }), trackBox,
+      h('div', { class: 'fl-row' }, h('label', { for: 'roomSel', class: 'fl-l', text: t('room') }), roomSel),
+      h('div', { class: 'fl-row checks' }, tg('onlyStar', t('onlyStar')), tg('onlyMine', t('onlyMine')), tg('showOps', t('showOps'))),
+      h('div', { class: 'sh-actions' }, h('button', { type: 'button', 'data-fk': 'reset', class: 'btn btn-quiet', onclick: resetFilters, text: t('clear') }),
+        h('button', { type: 'button', class: 'btn btn-primary', 'data-act': 'sclose', id: 'filterDone', text: t('showResults', { n: cnt }) }))];
+  }
+  function whoBody(first) {
+    return [h('p', { class: 'sh-lead', text: t('whoLead') }), whoPicker(), first ? h('p', { class: 'note', text: t('whoHow') }) : null,
+      h('div', { class: 'sh-actions' }, h('button', { type: 'button', class: who ? 'btn btn-quiet' : 'btn', 'data-act': 'sclose', text: who ? t('done') : t('whoLater') }))];
+  }
+  function roomSection() {
+    var sec = h('section', { class: 'dsec' }, h('h3', { text: t('roomTitle') }));
+    sec.appendChild(h('p', { class: 'note sh-first', text: canShare() ? t('roomLead') : t('roomNoServer') }));
+    sec.appendChild(h('p', { class: 'fl-l', text: t('whoTitle') })); sec.appendChild(whoPicker());
+    if (!canShare()) return sec;
+    if (!roomKey) { sec.appendChild(h('p', {}, h('button', { type: 'button', class: 'btn btn-primary btn-wide', 'data-act': 'roomcreate', text: t('roomCreate') }))); return sec; }
+    var st = who ? sync.status : 'off', label = t({ ok: 'syncOk', pending: 'syncPending', offline: 'syncOffline', error: 'syncError', wait: 'syncWait', off: 'syncOff' }[st]);
+    if (sync.denied) sec.appendChild(h('p', { class: 'warn w-c', role: 'alert', text: t('syncDenied') }));
+    sec.appendChild(h('p', { class: 'sync-line' }, h('span', { class: 'sync-b', 'data-s': st }, h('i', { class: 'sync-dot', 'aria-hidden': 'true' }), h('span', { text: label }))));
+    sec.appendChild(h('div', { class: 'sh-actions col' }, h('button', { type: 'button', class: 'btn btn-wide', 'data-act': 'roominvite', text: t('roomInvite') }),
+      navigator.share ? h('button', { type: 'button', class: 'btn btn-wide', 'data-act': 'roomsend', text: t('roomSend') }) : null,
+      h('p', { class: 'note', text: t('roomInviteHelp') }),
+      h('button', { type: 'button', class: 'btn btn-quiet btn-wide', 'data-act': 'roomleave', text: t('roomLeave') })));
+    return sec;
+  }
+  function menuBody() {
+    var th = state.theme, thLabel = th === 'light' ? t('themeLight') : th === 'dark' ? t('themeDark') : t('themeAuto');
+    var help = h('details', { class: 'help' }, h('summary', { text: t('helpTitle') }),
+      h('p', { text: t('intro') }), h('p', { class: 'help-leg' }, h('span', { class: 'lg lg-rec', text: t('legendRec') }), h('span', { class: 'lg lg-sel', text: t('legendSel') }), h('span', { class: 'lg lg-warn', text: t('legendWarn') })),
+      h('p', { text: t('bandHelp') }), h('p', { text: t('tzNote') + ' ' + t('srcNote', { d: D.builtAt }) }), h('p', { text: t('trNote') + ' ' + t('privNote') + ' ' + t('privNote2') }));
+    return [duoOn() ? h('p', {}, h('button', { type: 'button', class: 'btn btn-wide', 'data-act': 'flow', text: t('flowBtn') })) : null, roomSection(),
+      h('section', { class: 'dsec' }, h('h3', { text: t('display') }), h('div', { class: 'hd-row' },
+        h('div', { class: 'langseg', role: 'group', 'aria-label': t('lang') },
+          h('button', { type: 'button', 'data-fk': 'lang-ja', class: 'seg', lang: 'ja', 'aria-pressed': state.lang === 'ja' ? 'true' : 'false', onclick: function () { state.lang = 'ja'; savePrefs(); render(); }, text: '日本語' }),
+          h('button', { type: 'button', 'data-fk': 'lang-en', class: 'seg', lang: 'en', 'aria-pressed': state.lang === 'en' ? 'true' : 'false', onclick: function () { state.lang = 'en'; savePrefs(); render(); }, text: 'English' })),
+        h('button', { type: 'button', 'data-fk': 'theme', class: 'btn theme-btn', onclick: function () { state.theme = state.theme === 'auto' ? 'light' : state.theme === 'light' ? 'dark' : 'auto'; savePrefs(); render(); }, 'aria-label': t('theme') + ': ' + thLabel, text: t('theme') + ': ' + thLabel }))),
+      h('p', {}, h('button', { type: 'button', class: 'btn btn-wide', 'data-act': 'gotorecs', text: t('menuRecs') })), help];
+  }
+  function renderSheet() {
+    var el = $('sheet'), k = state.sheet; if (!k) return;
+    var prev = $('sScroll') ? $('sScroll').scrollTop : 0, ttl, body;
+    if (k === 'menu') { ttl = t('menuTitle'); body = menuBody(); }
+    else if (k === 'filters') { ttl = t('filtersTitle'); body = filtersBody(); }
+    else if (k === 'flow') { ttl = t('duoTitle'); body = [duoView()]; }
+    else { ttl = t('whoTitle'); body = whoBody(!who && !store.get(KEY_ASKED)); }
+    el.replaceChildren.apply(el, sheetFrame(ttl, body));
+    if (prev) $('sScroll').scrollTop = prev;
+  }
+  function openSheet(kind, opener) {
+    if (state.openId != null) return;
+    if (state.sheet) { state.sheet = kind; renderSheet(); return; }
+    state.sheet = kind; if (opener) lastOpener = opener;
+    if (!pushed) { try { history.pushState({ uxr: 1 }, ''); pushed = true; } catch (e) {} }
+    renderSheet(); setInert(true); $('sheet').hidden = false; $('scrim').hidden = false;
+    var f = kind === 'filters' ? $('q') : $('sheet').querySelector('.who-opt') || $('sheetClose');
+    if (kind === 'menu' || kind === 'flow') f = $('sheetClose');
+    if (f) f.focus();
+    renderNav();
+  }
+  function closeSheet(fromPop) {
+    if (!state.sheet) return;
+    var k = state.sheet; state.sheet = null; dropHistory(fromPop);
+    $('sheet').hidden = true; $('scrim').hidden = true; setInert(false);
+    if (k === 'who') store.set(KEY_ASKED, '1');
+    renderNav(); renderChrome();
+    var back = lastOpener && document.contains(lastOpener) ? lastOpener : null;
+    if (k === 'filters') back = document.querySelector('[data-act="filters"]'); else if (k === 'who' && !back) back = document.querySelector('[data-act="who"]');
+    if (k === 'menu') back = document.querySelector('[data-fk="nav-menu"]');
+    if (back) back.focus(); else $('main').focus();
+  }
+  function dropHistory(fromPop) { if (pushed) { pushed = false; if (!fromPop) { try { ignorePops++; history.back(); } catch (e) { ignorePops--; } } } }
+  function closeLayer(fromPop) { if (state.openId != null) closeDetail(fromPop); else if (state.sheet) closeSheet(fromPop); }
+
   // ---------- 全体の描画 ----------
-  var savedScroll = {};
+  var shownKey = null, wantNow = false, lastSig = '', hdSkip = false;
+  function scrollMainTo(el, frac) {
+    var m = $('main'); if (!el) return;
+    var y = el.getBoundingClientRect().top - m.getBoundingClientRect().top + m.scrollTop - m.clientHeight * (frac == null ? 0.3 : frac);
+    hdSkip = true; m.scrollTop = Math.max(0, y);
+  }
+  function scrollToNow() { var el = document.querySelector('.now-line') || document.querySelector('.now-marker'); if (el) scrollMainTo(el, 0.3); }
+  function jumpNow() {
+    var ns = nowFor(sel);
+    if (ns.phase !== 'during') { toast(t('nowOutToast', { d: fmtShort(ns.info.date), t: C.hhmm(ns.info.min) })); return; }
+    var changed = false;
+    if (state.view === 'mine' || state.view === 'recs') { state.view = lastBrowse; changed = true; }
+    if (state.day !== ns.dayIdx && !(state.view !== 'grid' && state.day === 'all')) { state.day = ns.dayIdx; changed = true; }
+    if (changed) { savePrefs(); render(); }
+    requestAnimationFrame(scrollToNow);
+  }
+  function nowSig() {
+    var ns = nowFor(sel), live2 = liveSet(), idx = 0;
+    if (ns.phase === 'during') S.forEach(function (s) { if (!s.ops && s.date === ns.info.date && s.start <= ns.info.min) idx++; });
+    return ns.phase + ns.dayIdx + ':' + Array.from(live2).join(',') + '|' + idx;
+  }
+  function tickNow() {
+    if (document.hidden) return;
+    var sg = nowSig();
+    if (sg !== lastSig) { lastSig = sg; render(); return; }
+    renderNow();
+    var line = document.querySelector('.now-line');
+    if (line) { var I = nowFor(sel).info, g = line.getAttribute('data-min0'); line.style.top = ((I.min + I.sec / 60 - Number(g)) * PX) + 'px'; var lt = line.querySelector('.now-tag'); if (lt) lt.textContent = C.hhmm(I.min); }
+    var mk2 = document.querySelector('.now-marker .now-tag'); if (mk2) mk2.textContent = C.hhmm(nowFor(sel).info.min);
+  }
   function render() {
-    var ae = document.activeElement, focusKey = null;
-    if (ae && ae.getAttribute && ae.getAttribute('data-act')) focusKey = { act: ae.getAttribute('data-act'), id: ae.getAttribute('data-id'), inDrawer: $('drawer').contains(ae) };
+    var ae = document.activeElement, focusKey = null, main = $('main');
+    if (ae && ae.getAttribute && ae.getAttribute('data-act') && ae.getAttribute('data-act') !== 'sclose') focusKey = { act: ae.getAttribute('data-act'), id: ae.getAttribute('data-id'), inDrawer: $('drawer').contains(ae), inSheet: $('sheet').contains(ae) };
     else if (ae && ae.getAttribute && ae.getAttribute('data-fk')) focusKey = { fk: ae.getAttribute('data-fk') };
-    var sc = $('ttScroll'); if (sc) savedScroll = { l: sc.scrollLeft, t: sc.scrollTop, same: state.view === 'grid' };
+    var key = state.view + ':' + state.day + ':' + state.lang, pos = { l: main.scrollLeft, t: main.scrollTop };
     if (state.view === 'grid' && state.day === 'all') state.day = 0;
+    if (state.view === 'grid' || state.view === 'list') lastBrowse = state.view;
     document.documentElement.lang = state.lang; document.title = t('title');
     document.body.setAttribute('data-mode', state.view);
-    renderChrome(); renderBar(); renderView();
+    live = liveSet(); lastSig = nowSig();
+    renderChrome(); renderView(); sync.flash = null;
     if (state.openId != null) { visibleOrder = currentOrder(); renderDrawer(); }
-    var fab = $('fab'); fab.hidden = !(sel.size && state.view === 'list'); fab.textContent = t('fab', { n: sel.size });
-    var sc2 = $('ttScroll'); if (sc2 && savedScroll.same) { sc2.scrollLeft = savedScroll.l; sc2.scrollTop = savedScroll.t; }
+    if (state.sheet) renderSheet();
+    if (shownKey === key) { main.scrollLeft = pos.l; main.scrollTop = pos.t; } else { main.scrollLeft = 0; main.scrollTop = 0; }
+    shownKey = key;
+    if (wantNow) { wantNow = false; requestAnimationFrame(scrollToNow); }
+    requestAnimationFrame(updateNowFab);
     if (focusKey) {
-      var q = focusKey.fk ? '[data-fk="' + focusKey.fk.replace(/"/g, '') + '"]' : (focusKey.inDrawer ? '#drawer ' : '#view ') + '[data-act="' + focusKey.act + '"]' + (focusKey.id ? '[data-id="' + focusKey.id + '"]' : '');
-      var el = document.querySelector(q) || (focusKey.act ? document.querySelector('#bar [data-act="' + focusKey.act + '"]') : null);
+      var q = focusKey.fk ? '[data-fk="' + focusKey.fk.replace(/"/g, '') + '"]' : (focusKey.inSheet ? '#sheet ' : focusKey.inDrawer ? '#drawer ' : '#view ') + '[data-act="' + focusKey.act + '"]' + (focusKey.id ? '[data-id="' + focusKey.id + '"]' : '');
+      var el = document.querySelector(q) || (focusKey.act ? document.querySelector('#hd [data-act="' + focusKey.act + '"]') : null);
       if (el && el !== document.activeElement) el.focus();
-      else if (!el && (!document.activeElement || document.activeElement === document.body) && state.openId == null) $('main').focus();
+      else if (!el && (!document.activeElement || document.activeElement === document.body) && state.openId == null && !state.sheet) $('main').focus();
     }
   }
   function currentList() {
-    var f = { day: state.view === 'grid' ? state.day : state.day, tracks: state.tracks, room: state.room, q: state.q, onlyMine: state.onlyMine, onlyStar: state.onlyStar, showOps: state.showOps };
+    var f = { day: state.day, tracks: state.tracks, room: state.room, q: state.q, onlyMine: state.onlyMine, onlyStar: state.onlyStar, showOps: state.showOps };
     return C.filterSessions(S, f, sel);
   }
   function currentOrder() {
@@ -501,26 +861,73 @@
     v.replaceChildren(node); $('loading').hidden = true;
     visibleOrder = currentOrder();
   }
-  function renderChrome() {
-    $('h1').textContent = t('title'); $('subtitle').textContent = t('subtitle'); $('skip').textContent = t('skip');
-    var th = state.theme, thLabel = th === 'light' ? t('themeLight') : th === 'dark' ? t('themeDark') : t('themeAuto');
-    if (th === 'auto') document.documentElement.removeAttribute('data-theme'); else document.documentElement.setAttribute('data-theme', th);
-    $('hdTools').replaceChildren(
-      h('div', { class: 'langseg', role: 'group', 'aria-label': t('lang') },
-        h('button', { type: 'button', 'data-fk': 'lang-ja', class: 'seg', lang: 'ja', 'aria-pressed': state.lang === 'ja' ? 'true' : 'false', onclick: function () { state.lang = 'ja'; savePrefs(); render(); }, text: '日本語' }),
-        h('button', { type: 'button', 'data-fk': 'lang-en', class: 'seg', lang: 'en', 'aria-pressed': state.lang === 'en' ? 'true' : 'false', onclick: function () { state.lang = 'en'; savePrefs(); render(); }, text: 'English' })),
-      h('button', { type: 'button', 'data-fk': 'theme', class: 'btn theme-btn', onclick: function () { state.theme = state.theme === 'auto' ? 'light' : state.theme === 'light' ? 'dark' : 'auto'; savePrefs(); render(); }, 'aria-label': t('theme') + ': ' + thLabel, text: t('theme') + ': ' + thLabel }));
-    $('legend').replaceChildren(h('span', { class: 'lg-label', text: t('legendLabel') + ':' }), h('span', { class: 'lg lg-rec', text: t('legendRec') }), h('span', { class: 'lg lg-sel', text: t('legendSel') }), h('span', { class: 'lg lg-warn', text: t('legendWarn') }));
-    var intro = $('intro');
-    intro.hidden = state.introDismissed;
-    if (!state.introDismissed) intro.replaceChildren(h('p', { text: t('intro') }), h('button', { type: 'button', class: 'icon-btn intro-x', 'aria-label': t('introClose'), text: '✕', onclick: function () { state.introDismissed = true; savePrefs(); render(); } }));
-    $('ft').replaceChildren(h('p', { text: t('tzNote') + ' ' + t('srcNote', { d: D.builtAt }) }), h('p', { text: t('trNote') + ' ' + t('privNote') }));
-    renderShareBanner();
+
+  // ---------- 二人の予定(時間順の行。同じ枠=一緒、重なる別の枠=別行動) ----------
+  function personLine(w) {
+    var ns = nowFor(idsOf(w)), s, tail;
+    if (ns.ongoing.length) { s = byId[ns.ongoing[0]]; tail = t('nowTill', { t: C.hhmm(s.end) }); return { lead: t('duoAt', { w: w }), s: s, tail: tail, live: true }; }
+    if (ns.next) { s = byId[ns.next.id]; return { lead: t('duoIdle', { w: w }) + ' ' + (s.date === ns.info.date ? '' : fmtShort(s.date) + ' ') + C.hhmm(s.start), s: s, tail: (s.date === ns.info.date ? '' : fmtShort(s.date) + ' ') + C.hhmm(s.start) + ' · ' + t('nowIn', { u: C.fmtUntil(ns.next.mins, state.lang) }), live: false }; }
+    return { lead: t('duoAt', { w: w }), s: null, tail: t('duoNothing'), live: false };
+  }
+  function duoItem(s) {
+    var isLive = live.has(s.id);
+    return h('div', { class: 'duo-item tr' + (isLive ? ' is-live' : '') + (s.star ? ' is-rec' : ''), 'data-sid': s.id, style: '--h:' + trackHue(s.track) },
+      h('span', { class: 'di-t', text: fmtRange(s) + (isLive ? ' · ' + t('nowLive') : '') }), h('span', { class: 'di-n', lang: state.lang === 'en' ? 'en' : 'ja', text: title(s) }), h('span', { class: 'di-r', text: where(s) }));
+  }
+  function duoView() {
+    var root = h('div', { class: 'duo' });
+    if (!duoOn()) { root.appendChild(h('div', { class: 'empty' }, h('p', { class: 'empty-t', text: t('duoTitle') }), h('p', { text: canShare() ? t('duoNone') : t('roomNoServer') }), canShare() ? h('p', {}, h('button', { type: 'button', class: 'btn btn-primary', 'data-act': 'menu', text: t('roomTitle') })) : null)); return root; }
+    var F = idsOf('F'), N = idsOf('N');
+    var nowCard = h('div', { class: 'duo-now', role: 'group', 'aria-label': t('duoNow') });
+    var pls = PEOPLE.map(function (w) { return { w: w, pl: personLine(w) }; });
+    if (pls[0].pl.s && pls[1].pl.s && pls[0].pl.s.id === pls[1].pl.s.id && pls[0].pl.live === pls[1].pl.live) pls = [{ w: 'FN', pl: pls[0].pl, both: true }];
+    pls.forEach(function (x) {
+      var pl = x.pl, w = x.w;
+      nowCard.appendChild(h('div', { class: 'dn-row' + (pl.live ? ' is-live' : '') },
+        x.both ? h('span', { class: 'pbs', 'aria-hidden': 'true' }, h('span', { class: 'pb pb-F', text: 'F' }), h('span', { class: 'pb pb-N', text: 'N' })) : h('span', { class: 'pb pb-' + w, 'aria-hidden': 'true', text: w }),
+        h('span', { class: 'dn-body' }, h('span', { class: 'dn-lead', text: (x.both ? t('together') + ' · ' + (pl.live ? t('nowLive') : t('nowNext')) : pl.lead) + (!x.both && w === who ? '(' + t('roomYou') + ')' : '') }),
+          h('span', { class: 'dn-s', lang: state.lang === 'en' ? 'en' : 'ja', text: pl.s ? title(pl.s) : '' }), h('span', { class: 'dn-m', text: (pl.s ? where(pl.s) + ' · ' : '') + pl.tail }))));
+    });
+    if (sync.status === 'offline' || sync.status === 'error') root.appendChild(h('p', { class: 'duo-stale', role: 'status', text: t('duoStale', { h: sync.lastOk ? C.hhmm(C.brusselsParts(sync.lastOk).min) : '--:--' }) }));
+    root.appendChild(nowCard);
+    var rows = C.duoRows(state.day === 'all' ? S : S.filter(function (s) { return s.day === state.day; }), F, N);
+    if (!rows.length) { root.appendChild(h('div', { class: 'empty' }, h('p', { class: 'empty-t', text: t('duoEmpty' ) }), h('p', { text: t('noneHint') }))); return root; }
+    root.appendChild(h('p', { class: 'duo-lead', text: t('duoLead') }));
+    var cur = -1, sec;
+    rows.forEach(function (r) {
+      if (r.day !== cur) {
+        cur = r.day;
+        sec = h('section', { class: 'day-sec', 'aria-labelledby': 'dh' + r.day }, h('h2', { class: 'day-h', id: 'dh' + r.day, text: fmtDate(days[r.day], true) }),
+          h('div', { class: 'duo-head', 'aria-hidden': 'true' }, h('span', {}), PEOPLE.map(function (w) { return h('span', { class: 'dh-c' }, h('span', { class: 'pb pb-' + w, text: w }), w === who ? h('small', { text: t('roomYou') }) : null); })));
+        root.appendChild(sec);
+      }
+      var tag = r.kind === 'together' ? t('together') : r.kind === 'split' ? t('apart') : '';
+      var timeCell = h('div', { class: 'dr-time' }, h('span', { text: C.hhmm(r.start) }), h('small', { text: C.hhmm(r.end) }), tag ? h('em', { class: 'dr-tag k-' + r.kind, text: tag }) : null);
+      var cells = r.kind === 'together'
+        ? [h('div', { class: 'dr-cell span2' }, pbs(r.both, false), duoItem(r.both))]
+        : [h('div', { class: 'dr-cell' + (r.a.length ? '' : ' none') }, r.a.length ? r.a.map(duoItem) : h('span', { class: 'dr-none', 'aria-hidden': 'true', text: '–' })),
+           h('div', { class: 'dr-cell' + (r.b.length ? '' : ' none') }, r.b.length ? r.b.map(duoItem) : h('span', { class: 'dr-none', 'aria-hidden': 'true', text: '–' }))];
+      sec.appendChild(h('div', { class: 'duo-row k-' + r.kind }, timeCell, cells));
+    });
+    return root;
   }
 
   // ---------- 共有リンクの受け取り ----------
   var pendingShare = null;
+  function adoptRoomFromHash() {   // 招待・設定リンク(#room= #ep= #code=)を取り込み、取り込んだ分はアドレスから消す
+    var ex = C.extractSecrets(location.hash);
+    if (!/(^|[#&])(room|ep|code)=/.test(location.hash)) return;
+    try { history.replaceState(null, '', location.pathname + location.search + (ex.rest ? '#' + ex.rest : '')); } catch (e) {}
+    var epChange = !!(ex.ep && ENDPOINT && ex.ep !== ENDPOINT), roomChange = !!(ex.room && roomKey && ex.room !== roomKey);
+    if ((epChange || roomChange) && !window.confirm(t(epChange ? 'epSwitchConfirm' : 'roomSwitchConfirm'))) return;   // 確認を通るまで何も保存しない
+    var cfg = false;
+    if (ex.ep && ex.ep !== ENDPOINT) { if (epChange && !ex.code) { CODE = ''; store.set('uxr26.code', ''); } ENDPOINT = ex.ep; store.set('uxr26.ep', ex.ep); cfg = true; }   // 場所が変わるときは、古いコードを新しい場所へ送らない
+    if (ex.code && ex.code !== CODE) { CODE = ex.code; store.set('uxr26.code', ex.code); cfg = true; }
+    if (ex.room && ex.room !== roomKey) { setRoom(ex.room, true); return; }
+    if (cfg) { startSync(); render(); if (canShare()) toast(t('setupDone')); }
+  }
   function checkHash() {
+    adoptRoomFromHash();
     var r = C.decodeShare(location.hash, known);
     if (!r) return;
     if (!r.ids.length) { clearHash(); toast(t('shareNone')); return; }
@@ -536,8 +943,8 @@
       h('p', { class: 'sb-t', text: t('shareTitle', { n: list.length }) + (p.unknown ? ' ' + t('shareUnknown', { n: p.unknown }) : '') }),
       h('details', { class: 'sb-d' }, h('summary', { text: t('shareView') }), h('ul', {}, list.map(function (s) { return h('li', { text: fmtDate(s.date, true) + ' ' + fmtRange(s) + ' ' + title(s) }); }))),
       h('div', { class: 'sb-a' },
-        h('button', { type: 'button', class: 'btn btn-primary', text: t('shareMerge'), onclick: function () { var ids = Array.from(sel).concat(p.ids); pendingShare = null; clearHash(); state.view = 'mine'; savePrefs(); setSel(ids, t('shareMerged', { n: new Set(ids).size }), true); window.scrollTo(0, 0); } }),
-        sel.size ? h('button', { type: 'button', class: 'btn', text: t('shareReplace', { n: sel.size }), onclick: function () { pendingShare = null; clearHash(); state.view = 'mine'; savePrefs(); setSel(p.ids, t('shareReplaced', { n: p.ids.length }), true); window.scrollTo(0, 0); } }) : null,
+        h('button', { type: 'button', class: 'btn btn-primary', text: t('shareMerge'), onclick: function () { var ids = Array.from(sel).concat(p.ids); pendingShare = null; clearHash(); state.view = 'mine'; savePrefs(); setSel(ids, t('shareMerged', { n: new Set(ids).size }), true); $('main').scrollTop = 0; } }),
+        sel.size ? h('button', { type: 'button', class: 'btn', text: t('shareReplace', { n: sel.size }), onclick: function () { pendingShare = null; clearHash(); state.view = 'mine'; savePrefs(); setSel(p.ids, t('shareReplaced', { n: p.ids.length }), true); $('main').scrollTop = 0; } }) : null,
         h('button', { type: 'button', class: 'btn btn-quiet', text: t('shareIgnore'), onclick: function () { pendingShare = null; clearHash(); render(); } })));
   }
 
@@ -564,6 +971,19 @@
       if (act === 'tog') toggle(Number(id));
       else if (act === 'open') { var gs = window.getSelection && window.getSelection().toString(); if (gs && gs.trim()) return; openDetail(id, b); }
       else if (act === 'close') closeDetail();
+      else if (act === 'sclose') closeSheet();
+      else if (act === 'legendoff') { store.set('uxr26.legendOff', '1'); render(); }
+      else if (act === 'filters') openSheet('filters', b);
+      else if (act === 'flow') { if (state.sheet) closeSheet(); openSheet('flow', b); }
+      else if (act === 'who') openSheet('who', b);
+      else if (act === 'menu') { if (state.sheet === 'menu') return; if (state.sheet) closeSheet(); openSheet('menu', b); }
+      else if (act === 'now') jumpNow();
+      else if (act === 'setwho') { var w = b.getAttribute('data-who'); store.set(KEY_ASKED, '1'); switchWho(w); say(t('whoSet', { w: w })); if (state.sheet === 'who') closeSheet(); else renderSheet(); toast(t('whoSet', { w: w })); }
+      else if (act === 'roomcreate') { setRoom(C.newRoomKey(), false); }
+      else if (act === 'roominvite') copyText(inviteUrl(), t('copiedInvite'));
+      else if (act === 'roomsend') { try { navigator.share({ title: t('titleShort'), url: inviteUrl() }).catch(function () {}); } catch (e) {} }
+      else if (act === 'roomleave') leaveRoom();
+      else if (act === 'gotorecs') { closeSheet(); state.view = 'recs'; savePrefs(); render(); }
       else if (act === 'prev') stepDetail(-1); else if (act === 'next') stepDetail(1);
       else if (act === 'print') window.print();
       else if (act === 'ics') downloadICS();
@@ -578,30 +998,80 @@
     }
     var c = e.target.closest ? e.target.closest('.card') : null;
     if (c && !e.target.closest('a,button,input,select,summary') && !(window.getSelection && window.getSelection().toString().trim())) openDetail(c.getAttribute('data-id'), c.querySelector('.open'));
-    if (e.target.id === 'scrim') closeDetail();
+    if (e.target.id === 'scrim') closeLayer();
   });
   document.addEventListener('keydown', function (e) {
-    if (state.openId == null) return;
-    if (e.key === 'Escape') { e.preventDefault(); closeDetail(); return; }
+    if (state.openId == null && !state.sheet) return;
+    var layer = state.sheet ? $('sheet') : $('drawer');
+    if (e.key === 'Escape') { e.preventDefault(); closeLayer(); return; }
     if (e.key === 'Tab') {
-      var f = Array.prototype.filter.call($('drawer').querySelectorAll('a[href],button:not([disabled]),input,select,[tabindex="0"]'), function (x) { return x.offsetParent !== null; });
+      var f = Array.prototype.filter.call(layer.querySelectorAll('a[href],button:not([disabled]),input,select,summary,[tabindex="0"]'), function (x) { return x.offsetParent !== null; });
       if (!f.length) return; var first = f[0], last = f[f.length - 1];
-      if (!$('drawer').contains(document.activeElement)) { e.preventDefault(); first.focus(); }
+      if (!layer.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
       else if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     }
   });
   window.addEventListener('hashchange', checkHash);
-  window.addEventListener('popstate', function () { if (ignorePops > 0) { ignorePops--; return; } if (state.openId != null) { pushed = false; closeDetail(true); } });
+  window.addEventListener('popstate', function () { if (ignorePops > 0) { ignorePops--; return; } if (state.openId != null || state.sheet) { pushed = false; closeLayer(true); } });
   window.addEventListener('storage', function (e) { if (e.key === C.KEY_SEL) { sel = new Set(C.loadSelection(store, known)); render(); } });
   var viewBeforePrint = null;
   window.addEventListener('beforeprint', function () { if (state.view !== 'mine') { viewBeforePrint = state.view; state.view = 'mine'; render(); } });
   window.addEventListener('afterprint', function () { if (viewBeforePrint) { state.view = viewBeforePrint; viewBeforePrint = null; render(); } });
 
+  // ---------- ヘッダーの畳み(下へスクロールで「いま」行を畳み、少し戻すと出す) ----------
+  (function () {
+    var main = $('main'), hd = $('hd'), st = { min: false, acc: 0 }, last = 0, tk = false;
+    function apply(min) {
+      var top0 = main.scrollTop, h0 = hd.offsetHeight; hd.classList.toggle('hd-min', min); var dh = h0 - hd.offsetHeight;
+      if (dh && !(top0 <= 8 && !min)) main.scrollTop = Math.max(0, top0 - dh);   // main の上端が動く分だけ戻して、枠が画面で跳ばないようにする
+      last = main.scrollTop;
+    }
+    window.__expandHd = function () { if (st.min) { st = { min: false, acc: 0 }; apply(false); } };
+    main.addEventListener('scroll', function () {
+      if (tk) return; tk = true;
+      requestAnimationFrame(function () {
+        tk = false; var ae = document.activeElement;
+        if (hdSkip) { hdSkip = false; last = main.scrollTop; st = { min: st.min, acc: 0 }; updateNowFab(); return; }   // 「いま」への移動など、プログラムによる移動では畳まない
+        if ((ae && /INPUT|SELECT|TEXTAREA/.test(ae.tagName)) || sync.status === 'error' || sync.status === 'offline') { st = { min: st.min, acc: 0 }; last = main.scrollTop; if (st.min && !(ae && /INPUT|SELECT|TEXTAREA/.test(ae.tagName))) { st.min = false; apply(false); } updateNowFab(); return; }
+        var was = st.min, nx = C.headerStep(st, main.scrollTop, last); last = main.scrollTop;
+        st = { min: was, acc: nx.acc };
+        if (nx.min !== was) { st.min = nx.min; apply(nx.min); }
+        updateNowFab();
+      });
+    }, { passive: true });
+  })();
+
+  // ---------- 「いま」が画面の外のとき、押せる「いま」ボタンを下に出す ----------
+  var nowFab = h('button', { type: 'button', class: 'now-fab', id: 'nowFab', 'data-act': 'now', hidden: true });
+  document.body.appendChild(nowFab);
+  function updateNowFab() {
+    var main = $('main'), el = document.querySelector('.now-line') || document.querySelector('.now-marker'), show = false, up = false;
+    if (el && !state.sheet && state.openId == null) { var r = el.getBoundingClientRect(), m = main.getBoundingClientRect(); if (r.bottom < m.top + 40) { show = true; up = true; } else if (r.top > m.bottom - 8) show = true; }
+    nowFab.hidden = !show;
+    if (show && nowFab.getAttribute('data-up') !== (up ? '1' : '0')) { nowFab.setAttribute('data-up', up ? '1' : '0'); nowFab.replaceChildren(icon('now'), h('span', { text: (up ? '↑ ' : '↓ ') + t('now') })); }
+    nowFab.setAttribute('aria-label', t('now') + ': ' + t('nowJump'));
+  }
+
+  // ---------- 公式から削除された枠が、端末に保存済みの選択に残っていたら一度だけ知らせる ----------
+  function noticeRemoved() {
+    var rm = D.removed || {}, hits = C.removedHits(readJSON(C.KEY_SEL, []), rm, readJSON('uxr26.rmSeen', []));
+    if (!hits.length) return;
+    store.set('uxr26.rmSeen', JSON.stringify(readJSON('uxr26.rmSeen', []).concat(hits)));
+    var names = hits.map(function (id) { var r = rm[id]; return (r.title || '') + (r.when ? '(' + r.when + ')' : ''); }).join(' / ');
+    setTimeout(function () { toast(t('removedNote', { n: hits.length, t: names })); }, 800);
+  }
   // ---------- 起動 ----------
   liveEl = h('div', { class: 'sr-only', 'aria-live': 'polite', id: 'live' }); document.body.appendChild(liveEl);
-  document.body.appendChild(h('button', { type: 'button', class: 'fab', id: 'fab', hidden: true, onclick: function () { setView('mine'); } }));
-  searchInput = h('input', { type: 'search', id: 'q', 'data-fk': 'q', class: 'q', autocomplete: 'off', enterkeyhint: 'search', oninput: function () { state.q = this.value; renderView(); if (state.openId != null) { /* 閉じてから探す */ } } });
-  window.__uxr = { state: state, sel: function () { return Array.from(sel); } };
-  render(); checkHash();
+  searchInput = h('input', { type: 'search', id: 'q', 'data-fk': 'q', class: 'q', autocomplete: 'off', autocapitalize: 'off', enterkeyhint: 'search', oninput: function () { state.q = this.value; renderView(); renderDayBar(); var d = $('filterDone'); if (d) d.textContent = t('showResults', { n: currentOrder().length }); renderChrome(); } });
+  window.__uxr = { state: state, sel: function () { return Array.from(sel); }, peer: function () { return Array.from(peer.ids); }, sync: sync };
+  (function initialDay() { var ns = nowFor(sel); if (ns.phase === 'during') { state.day = ns.dayIdx; wantNow = state.view === 'grid' || state.view === 'list'; } })();
+  if (state.view === 'grid' && state.day === 'all') state.day = 0;
+  document.addEventListener('visibilitychange', function () { if (document.hidden) { clearTimeout(sync.timer); if (syncEnabled() && who && sync.hash && getMeta().dirty) Sync.put(ENDPOINT, sync.hash, who, Array.from(sel), true, CODE); } else { sync.lastActive = Date.now(); sync.fails = 0; schedule(0); tickNow(); } });
+  window.addEventListener('online', function () { sync.fails = 0; schedule(0); });
+  window.addEventListener('offline', function () { if (syncEnabled()) setStatus(getMeta().dirty ? 'pending' : 'offline'); });
+  setInterval(tickNow, 15000);
+  noticeRemoved();
+  render(); adoptRoomFromHash(); checkHash(); startSync();
+  if (!who && !state.sheet && !store.get(KEY_ASKED) && !pendingShare) openSheet('who');
 })();

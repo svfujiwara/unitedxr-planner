@@ -2,41 +2,48 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-JXLSEme6Ru3ZF7mcaV0UmbxPzJpf5/nSbpeyluUn8hE='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src https://*.workers.dev; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1f1f1f" media="(prefers-color-scheme: dark)">
 <meta name="referrer" content="no-referrer">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="UXR 2026">
 <title>UnitedXR Europe 2026 日程プランナー</title>
-<meta name="description" content="UnitedXR Europe 2026(12月7〜9日・ブリュッセル)の全149セッションから、参加予定を選んで、かち合いを確かめ、印刷・カレンダー・URLで共有できます。">
+<meta name="description" content="UnitedXR Europe 2026(12月7〜9日・ブリュッセル)の全148セッションから、参加予定を選んで、かち合いを確かめ、二人で予定を共有できます。">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/app.css?v=2026-12-04">
+<link rel="stylesheet" href="assets/app.css?v=2026-12-08">
 <script>try{var t=JSON.parse(localStorage.getItem('uxr26.prefs')||'{}').theme;if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#main" id="skip">本文へ移動</a>
-<header class="hd" id="hd">
-  <div class="hd-in">
-    <div class="brand">
+<div class="app" id="app">
+  <header class="hd" id="hd">
+    <div class="hd-a">
       <h1 id="h1"></h1>
-      <p class="sub" id="subtitle"></p>
+      <div class="hd-b" id="dayBar"></div>
+      <span class="sync" id="sync" role="status"></span>
+      <div class="hd-tools" id="hdTools"></div>
     </div>
-    <div class="hd-tools" id="hdTools"></div>
-  </div>
-</header>
-<div id="shareBanner" class="share-banner" hidden></div>
-<div class="intro" id="intro" hidden></div>
-<nav class="bar" id="bar" aria-label="操作"></nav>
-<div class="legend" id="legend" role="note" aria-label="印の見方"></div>
-<main id="main" tabindex="-1">
-  <noscript><p class="empty">このページの表示には JavaScript が必要です。</p></noscript>
-  <p class="empty" id="loading">読み込み中…</p>
-  <div id="view"></div>
-</main>
-<footer class="ft" id="ft"></footer>
+    <div class="hd-c" id="nowStrip"></div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div id="shareBanner" class="share-banner" hidden></div>
+    <noscript><p class="empty">このページの表示には JavaScript が必要です。</p></noscript>
+    <p class="empty" id="loading">読み込み中…</p>
+    <div id="view"></div>
+  </main>
+  <nav class="nav" id="nav" aria-label="表示の切り替え"></nav>
+</div>
 <div class="scrim" id="scrim" hidden></div>
 <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle" hidden></aside>
+<aside class="drawer sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sTitle" hidden></aside>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-<script src="assets/data.js?v=2026-12-04"></script>
-<script src="assets/core.js?v=2026-12-04"></script>
-<script src="assets/app.js?v=2026-12-04"></script>
+<script src="assets/data.js?v=2026-12-08"></script>
+<script src="assets/core.js?v=2026-12-08"></script>
+<script src="assets/sync.js?v=2026-12-08"></script>
+<script src="assets/app.js?v=2026-12-08"></script>
 </body>
 </html>

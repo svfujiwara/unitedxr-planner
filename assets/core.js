@@ -174,8 +174,168 @@
     return L.map(function (l) { return fold(l); }).join('\r\n') + '\r\n';
   }
 
+  // ================= v2: ブリュッセル時間・二人の選択・同期の判断(画面に依存しない) =================
+  var PEOPLE = ['F', 'N'];
+  var dtf = null;
+  function brusselsParts(ms) { // 端末の時計・タイムゾーンに関係なく、ブリュッセルの日付と時刻を返す
+    if (!dtf) dtf = new Intl.DateTimeFormat('en-GB', { timeZone: TZ, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' });
+    var o = {}; dtf.formatToParts(new Date(ms)).forEach(function (p) { o[p.type] = p.value; });
+    return { date: o.year + '-' + o.month + '-' + o.day, min: Number(o.hour) * 60 + Number(o.minute), sec: Number(o.second) };
+  }
+  function dayDiff(a, b) { // 日付文字列 a から b までの日数
+    var x = a.split('-').map(Number), y = b.split('-').map(Number);
+    return Math.round((Date.UTC(y[0], y[1] - 1, y[2]) - Date.UTC(x[0], x[1] - 1, x[2])) / 86400000);
+  }
+  // days: 会期の日付(昇順)。ids: 対象の人の参加予定。
+  function nowState(sessions, days, ms, ids) {
+    var info = brusselsParts(ms), dayIdx = days.indexOf(info.date);
+    var phase = dayIdx >= 0 ? 'during' : (info.date < days[0] ? 'before' : info.date > days[days.length - 1] ? 'after' : 'between');
+    var set = ids instanceof Set ? ids : new Set(ids || []);
+    var ongoing = [], next = null;
+    sessions.forEach(function (s) {
+      if (s.ops || !set.has(s.id)) return;
+      var dd = dayDiff(info.date, s.date);
+      if (dd === 0 && s.start <= info.min && info.min < s.end) ongoing.push(s.id);
+      var until = dd * 1440 + s.start - info.min;
+      if (until > 0 && (!next || until < next.mins || (until === next.mins && s.id < next.id))) next = { id: s.id, mins: until };
+    });
+    ongoing.sort(function (a, b) { return a - b; });
+    return { info: info, dayIdx: dayIdx, phase: phase, ongoing: ongoing, next: next };
+  }
+  function fmtUntil(mins, lang) { // 残り時間の言い方(分・時間・日)
+    var d = Math.floor(mins / 1440), h = Math.floor((mins % 1440) / 60), m = mins % 60;
+    if (lang === 'en') return d ? d + 'd ' + h + 'h' : h ? h + 'h ' + m + 'm' : m + ' min';
+    return d ? d + '日' + h + '時間' : h ? h + '時間' + m + '分' : m + '分';
+  }
+
+  // ---- 二人の選択の並べ方 ----
+  function duoRows(sessions, aIds, bIds) { // 時間順の行。一緒=同じ枠を二人とも選択、別行動=重なる別の枠
+    var A = aIds instanceof Set ? aIds : new Set(aIds), B = bIds instanceof Set ? bIds : new Set(bIds);
+    var list = sortSessions(sessions.filter(function (s) { return !s.ops && (A.has(s.id) || B.has(s.id)); }));
+    var rows = [];
+    list.forEach(function (s) {
+      var inA = A.has(s.id), inB = B.has(s.id);
+      if (inA && inB) { rows.push({ kind: 'together', start: s.start, end: s.end, day: s.day, both: s, a: [], b: [] }); return; }
+      var side = inA ? 'a' : 'b', other = inA ? 'b' : 'a';
+      for (var i = rows.length - 1; i >= 0 && i >= rows.length - 4; i--) { // 直近の行に、重なる反対側の枠があれば同じ行へ
+        var r = rows[i];
+        if (r.day !== s.day || r.kind === 'together') continue;
+        if (r[other].length && !r[side].length && s.start < r.end && r.start < s.end) { r[side].push(s); r.kind = 'split'; r.start = Math.min(r.start, s.start); r.end = Math.max(r.end, s.end); return; }
+        if (r[side].length && s.start < r.end && r.start < s.end && r.kind !== 'split') { r[side].push(s); r.end = Math.max(r.end, s.end); return; }
+      }
+      var row = { kind: 'solo', start: s.start, end: s.end, day: s.day, both: null, a: [], b: [] }; row[side].push(s); rows.push(row);
+    });
+    return rows;
+  }
+
+  // ---- 時間割の枠の状態(自分/相手の選択だけで決まる)・同時間帯の相手の別枠・相手の変更の差分 ----
+  function slotState(id, mine, peer) {
+    var m = mine.has(id), p = peer.has(id);
+    return m && p ? 'together' : m ? 'mine' : p ? 'peer' : 'none';
+  }
+  function peerAt(s, sessions, peerIds) { // s と時間が重なる、相手が選んだ別の枠(運営枠は除く)
+    var set = peerIds instanceof Set ? peerIds : new Set(peerIds);
+    return sessions.filter(function (o) { return !o.ops && o.id !== s.id && set.has(o.id) && overlap(s, o); }).sort(function (a, b) { return a.start - b.start || a.id - b.id; });
+  }
+  function diffPeer(prev, next) {
+    var a = prev instanceof Set ? prev : new Set(prev), b = next instanceof Set ? next : new Set(next);
+    return { added: Array.from(b).filter(function (x) { return !a.has(x); }).sort(function (x, y) { return x - y; }), removed: Array.from(a).filter(function (x) { return !b.has(x); }).sort(function (x, y) { return x - y; }) };
+  }
+
+  // ---- 同期の判断(自分の分は自分が正。データを消さない) ----
+  // local: { ids, dirty, syncedT }  remote: null か { ids, t }(t はサーバーの時計)
+  // 返り値: { ids, push, adopt }。push=サーバーへ書く、adopt=サーバーの内容を取り込む
+  function sameIds(a, b) { if (a.length !== b.length) return false; var s = new Set(a); return b.every(function (x) { return s.has(x); }); }
+  function resolveSelection(local, remote) {
+    var L = (local.ids || []).slice();
+    var R = remote && Array.isArray(remote.ids) ? remote.ids.slice() : null;
+    if (local.dirty && !local.syncedT && R && R.length) { var u0 = L.slice(); R.forEach(function (x) { if (u0.indexOf(x) < 0) u0.push(x); }); u0.sort(function (a, b) { return a - b; }); return { ids: u0, push: !sameIds(u0, R), adopt: !sameIds(u0, L) }; } // 最初の接続前に触った場合も、消さずに合わせる
+  if (local.dirty) return { ids: L, push: !R || !sameIds(L, R), adopt: false };     // この端末の操作が未送信 → こちらが正
+    if (!R) return { ids: L, push: L.length > 0, adopt: false };    // サーバーに記録が無い。手元に予定があれば上げる(空の手元では何も書かない)
+    if (!local.syncedT) {                                                               // 最初の接続: 消さずに合わせる
+      if (!L.length) return { ids: R, push: false, adopt: R.length > 0 };
+      var u = L.slice(); R.forEach(function (x) { if (u.indexOf(x) < 0) u.push(x); }); u.sort(function (a, b) { return a - b; });
+      return { ids: u, push: !sameIds(u, R), adopt: !sameIds(u, L) };
+    }
+    if (remote.t > local.syncedT && !sameIds(L, R)) return { ids: R, push: false, adopt: true };  // 別の端末で同じ人が変更した
+    return { ids: L, push: false, adopt: false };
+  }
+  // 端末に保存してある選択のうち、公式から削除された枠(removed: id → 情報)に当たる物。未通知の分だけ返す
+  function removedHits(rawIds, removed, seen) {
+    var out = [], sn = new Set(seen || []); if (!Array.isArray(rawIds)) return out;
+    rawIds.forEach(function (x) { x = Number(x); if (removed && Object.prototype.hasOwnProperty.call(removed, x) && !sn.has(x) && out.indexOf(x) < 0) out.push(x); });
+    return out;
+  }
+  function sanitizeIds(arr, known) {
+    var out = []; if (!Array.isArray(arr)) return out;
+    arr.forEach(function (x) { x = Number(x); if (known.has(x) && out.indexOf(x) < 0) out.push(x); });
+    return out.sort(function (a, b) { return a - b; });
+  }
+
+  // ---- 部屋の合言葉(URL の # に入れる。サーバーにはハッシュだけ送る) ----
+  function parseRoomKey(hash) {
+    var m = /(?:^|[#&])room=([A-Za-z0-9_-]{22,128})(?:&|$)/.exec(String(hash || ''));
+    return m ? m[1] : null;
+  }
+  function stripRoomKey(hash) { // 他の項目(sel=)は残す。返り値は # なしの文字列
+    return String(hash || '').replace(/^#/, '').split('&').filter(function (x) { return x && !/^room=/.test(x); }).join('&');
+  }
+  // URL の # から、部屋の合言葉・共有サーバーの場所・アクセスコードを取り出す(取り出した分は rest から除く。不正な値は捨てる)
+  function extractSecrets(hash) {
+    var out = { room: null, ep: null, code: null, rest: '' }, rest = [];
+    String(hash || '').replace(/^#/, '').split('&').filter(Boolean).forEach(function (p) {
+      var m = /^(room|ep|code)=(.*)$/.exec(p); if (!m) { rest.push(p); return; }
+      var v; try { v = decodeURIComponent(m[2]); } catch (e) { return; }
+      if (m[1] === 'room' && /^[A-Za-z0-9_-]{22,128}$/.test(v)) out.room = v;
+      else if (m[1] === 'ep' && /^(https:\/\/[A-Za-z0-9.-]+|http:\/\/(localhost|127\.0\.0\.1)(:\d+)?)$/.test(v)) out.ep = v;
+      else if (m[1] === 'code' && /^[A-Za-z0-9_-]{16,128}$/.test(v)) out.code = v;
+    });
+    out.rest = rest.join('&'); return out;
+  }
+  function newRoomKey(cryptoObj) {
+    var c = cryptoObj || (typeof crypto !== 'undefined' ? crypto : null), b = new Uint8Array(24); c.getRandomValues(b);
+    var s = ''; for (var i = 0; i < b.length; i++) s += String.fromCharCode(b[i]);
+    return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+  function roomHash(key, cryptoObj) {
+    var c = cryptoObj || (typeof crypto !== 'undefined' ? crypto : null);
+    return c.subtle.digest('SHA-256', new TextEncoder().encode('uxr26|' + key)).then(function (buf) {
+      return Array.from(new Uint8Array(buf)).map(function (x) { return ('0' + x.toString(16)).slice(-2); }).join('');
+    });
+  }
+
+  // ---- 時間帯の帯(自分/相手の占有を、時間で切って種類分けする) ----
+  // sessions: その日の全枠(絞り込み前)。返り値: [{ start, end, kind, ids }]。kind: mine / peer / together(同じ枠) / apart(別の枠が重なる) / clash(自分同士が重なる)
+  function busyBands(sessions, mineIds, peerIds, day) {
+    var M = mineIds instanceof Set ? mineIds : new Set(mineIds || []), P = peerIds instanceof Set ? peerIds : new Set(peerIds || []);
+    var list = sessions.filter(function (s) { return !s.ops && s.day === day && (M.has(s.id) || P.has(s.id)); });
+    var pts = []; list.forEach(function (s) { pts.push(s.start, s.end); });
+    pts = pts.filter(function (x, i) { return pts.indexOf(x) === i; }).sort(function (a, b) { return a - b; });
+    var out = [];
+    for (var i = 0; i + 1 < pts.length; i++) {
+      var a = pts[i], b = pts[i + 1];
+      var cov = list.filter(function (s) { return s.start <= a && b <= s.end; });
+      if (!cov.length) continue;
+      var m = cov.filter(function (s) { return M.has(s.id); }), p = cov.filter(function (s) { return P.has(s.id); }), kind;
+      if (m.length > 1) kind = 'clash';
+      else if (m.length && p.length) kind = p.some(function (x) { return x.id === m[0].id; }) ? 'together' : 'apart';
+      else kind = m.length ? 'mine' : 'peer';
+      var ids = cov.map(function (s) { return s.id; }).sort(function (x, y) { return x - y; }).join(',');
+      var last = out[out.length - 1];
+      if (last && last.end === a && last.kind === kind && last.ids === ids) last.end = b; else out.push({ start: a, end: b, kind: kind, ids: ids });
+    }
+    return out;
+  }
+  // ヘッダーを畳むかの判断(下へ一定量で畳み、上へ少し戻すと出す。上端付近では常に出す)
+  function headerStep(st, top, last) {
+    var d = top - last, acc = (d > 0) === (st.acc > 0) ? st.acc + d : d, min = st.min;
+    if (top <= 8) return { min: false, acc: 0 };
+    if (!min && acc >= 30 && top > 80) min = true; else if (min && acc <= -14) min = false;
+    return { min: min, acc: acc };
+  }
+
   function hhmm(m) { return pad(Math.floor(m / 60)) + ':' + pad(m % 60); }
   return { KEY_SEL: KEY_SEL, KEY_PREF: KEY_PREF, TRAVEL_MIN: TRAVEL_MIN, safeStorage: safeStorage, loadSelection: loadSelection, saveSelection: saveSelection,
     loadPrefs: loadPrefs, savePrefs: savePrefs, encodeShare: encodeShare, decodeShare: decodeShare, overlap: overlap, analyze: analyze,
-    filterSessions: filterSessions, recsByDay: recsByDay, sortSessions: sortSessions, assignLanes: assignLanes, buildICS: buildICS, localStamp: localStamp, jstRange: jstRange, googleCalendarUrl: googleCalendarUrl, TZ: TZ, icsEscape: icsEscape, fold: fold, hhmm: hhmm };
+    filterSessions: filterSessions, recsByDay: recsByDay, sortSessions: sortSessions, assignLanes: assignLanes, buildICS: buildICS, localStamp: localStamp, jstRange: jstRange, googleCalendarUrl: googleCalendarUrl, TZ: TZ, PEOPLE: PEOPLE, slotState: slotState, busyBands: busyBands, headerStep: headerStep, peerAt: peerAt, diffPeer: diffPeer, dayDiff: dayDiff, brusselsParts: brusselsParts, nowState: nowState, fmtUntil: fmtUntil, duoRows: duoRows, resolveSelection: resolveSelection, sanitizeIds: sanitizeIds, removedHits: removedHits, parseRoomKey: parseRoomKey, extractSecrets: extractSecrets, stripRoomKey: stripRoomKey, newRoomKey: newRoomKey, roomHash: roomHash, icsEscape: icsEscape, fold: fold, hhmm: hhmm };
 });
