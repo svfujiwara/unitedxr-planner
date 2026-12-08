@@ -233,10 +233,6 @@
     var m = mine.has(id), p = peer.has(id);
     return m && p ? 'together' : m ? 'mine' : p ? 'peer' : 'none';
   }
-  function peerAt(s, sessions, peerIds) { // s と時間が重なる、相手が選んだ別の枠(運営枠は除く)
-    var set = peerIds instanceof Set ? peerIds : new Set(peerIds);
-    return sessions.filter(function (o) { return !o.ops && o.id !== s.id && set.has(o.id) && overlap(s, o); }).sort(function (a, b) { return a.start - b.start || a.id - b.id; });
-  }
   function diffPeer(prev, next) {
     var a = prev instanceof Set ? prev : new Set(prev), b = next instanceof Set ? next : new Set(next);
     return { added: Array.from(b).filter(function (x) { return !a.has(x); }).sort(function (x, y) { return x - y; }), removed: Array.from(a).filter(function (x) { return !b.has(x); }).sort(function (x, y) { return x - y; }) };
@@ -304,28 +300,6 @@
     });
   }
 
-  // ---- 時間帯の帯(自分/相手の占有を、時間で切って種類分けする) ----
-  // sessions: その日の全枠(絞り込み前)。返り値: [{ start, end, kind, ids }]。kind: mine / peer / together(同じ枠) / apart(別の枠が重なる) / clash(自分同士が重なる)
-  function busyBands(sessions, mineIds, peerIds, day) {
-    var M = mineIds instanceof Set ? mineIds : new Set(mineIds || []), P = peerIds instanceof Set ? peerIds : new Set(peerIds || []);
-    var list = sessions.filter(function (s) { return !s.ops && s.day === day && (M.has(s.id) || P.has(s.id)); });
-    var pts = []; list.forEach(function (s) { pts.push(s.start, s.end); });
-    pts = pts.filter(function (x, i) { return pts.indexOf(x) === i; }).sort(function (a, b) { return a - b; });
-    var out = [];
-    for (var i = 0; i + 1 < pts.length; i++) {
-      var a = pts[i], b = pts[i + 1];
-      var cov = list.filter(function (s) { return s.start <= a && b <= s.end; });
-      if (!cov.length) continue;
-      var m = cov.filter(function (s) { return M.has(s.id); }), p = cov.filter(function (s) { return P.has(s.id); }), kind;
-      if (m.length > 1) kind = 'clash';
-      else if (m.length && p.length) kind = p.some(function (x) { return x.id === m[0].id; }) ? 'together' : 'apart';
-      else kind = m.length ? 'mine' : 'peer';
-      var ids = cov.map(function (s) { return s.id; }).sort(function (x, y) { return x - y; }).join(',');
-      var last = out[out.length - 1];
-      if (last && last.end === a && last.kind === kind && last.ids === ids) last.end = b; else out.push({ start: a, end: b, kind: kind, ids: ids });
-    }
-    return out;
-  }
   // 「私の予定」の並び(日時順の枠)に対して、いまとの関係を決める。info は brusselsParts の結果
   // status: past(終了)・live(進行中)・future(これから)。今日の区切り線は、今日の最初の future の前、無ければ今日の最後の後
   function mineTimeline(sorted, info) {
@@ -333,6 +307,14 @@
     sorted.forEach(function (s) { status[s.id] = s.date < info.date ? 'past' : s.date > info.date ? 'future' : s.end <= info.min ? 'past' : s.start <= info.min ? 'live' : 'future'; });
     var today = sorted.filter(function (s) { return s.date === info.date; }), first = today.filter(function (s) { return status[s.id] === 'future'; })[0];
     return { status: status, dividerBefore: first ? first.id : null, dividerAtEnd: !!(today.length && !first) };
+  }
+  // 自分の予定が入っている時間(その日の選択した枠の時間を、重なり・隣り合いを合わせて区間にする)
+  function busyIntervals(sessions, ids, day) {
+    var set = ids instanceof Set ? ids : new Set(ids || []);
+    var list = sessions.filter(function (s) { return !s.ops && s.day === day && set.has(s.id); }).map(function (s) { return [s.start, s.end]; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; });
+    var out = [];
+    list.forEach(function (x) { var l = out[out.length - 1]; if (l && x[0] <= l[1]) l[1] = Math.max(l[1], x[1]); else out.push([x[0], x[1]]); });
+    return out;
   }
   // ヘッダーを畳むかの判断(下へ一定量で畳み、上へ少し戻すと出す。上端付近では常に出す)
   function headerStep(st, top, last) {
@@ -345,5 +327,5 @@
   function hhmm(m) { return pad(Math.floor(m / 60)) + ':' + pad(m % 60); }
   return { KEY_SEL: KEY_SEL, KEY_PREF: KEY_PREF, TRAVEL_MIN: TRAVEL_MIN, safeStorage: safeStorage, loadSelection: loadSelection, saveSelection: saveSelection,
     loadPrefs: loadPrefs, savePrefs: savePrefs, encodeShare: encodeShare, decodeShare: decodeShare, overlap: overlap, analyze: analyze,
-    filterSessions: filterSessions, recsByDay: recsByDay, sortSessions: sortSessions, assignLanes: assignLanes, buildICS: buildICS, localStamp: localStamp, jstRange: jstRange, googleCalendarUrl: googleCalendarUrl, TZ: TZ, PEOPLE: PEOPLE, slotState: slotState, busyBands: busyBands, headerStep: headerStep, mineTimeline: mineTimeline, peerAt: peerAt, diffPeer: diffPeer, dayDiff: dayDiff, brusselsParts: brusselsParts, nowState: nowState, fmtUntil: fmtUntil, duoRows: duoRows, resolveSelection: resolveSelection, sanitizeIds: sanitizeIds, removedHits: removedHits, parseRoomKey: parseRoomKey, extractSecrets: extractSecrets, stripRoomKey: stripRoomKey, newRoomKey: newRoomKey, roomHash: roomHash, icsEscape: icsEscape, fold: fold, hhmm: hhmm };
+    filterSessions: filterSessions, recsByDay: recsByDay, sortSessions: sortSessions, assignLanes: assignLanes, buildICS: buildICS, localStamp: localStamp, jstRange: jstRange, googleCalendarUrl: googleCalendarUrl, TZ: TZ, PEOPLE: PEOPLE, slotState: slotState, headerStep: headerStep, busyIntervals: busyIntervals, mineTimeline: mineTimeline, diffPeer: diffPeer, dayDiff: dayDiff, brusselsParts: brusselsParts, nowState: nowState, fmtUntil: fmtUntil, duoRows: duoRows, resolveSelection: resolveSelection, sanitizeIds: sanitizeIds, removedHits: removedHits, parseRoomKey: parseRoomKey, extractSecrets: extractSecrets, stripRoomKey: stripRoomKey, newRoomKey: newRoomKey, roomHash: roomHash, icsEscape: icsEscape, fold: fold, hhmm: hhmm };
 });
