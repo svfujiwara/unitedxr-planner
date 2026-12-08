@@ -571,3 +571,8 @@ body[data-mode="grid"] h1,body[data-mode="list"] h1{position:absolute;width:1px;
 body:not([data-mode="grid"]) .hint-line{display:none}
 .slot.st-together{background:var(--primary-container)}
 .slot.st-together .slot-n,.slot.st-together .slot-t,.slot.st-together .slot-st{color:var(--on-primary-container)}
+
+.status-bar{flex:none;display:flex;gap:var(--sp-3);align-items:center;justify-content:space-between;padding:var(--sp-2) max(var(--sp-3),env(safe-area-inset-left));background:var(--warn-bg);color:var(--warn-ink);border-bottom:1px solid var(--warn-line);font-size:14px;line-height:1.5}
+.status-bar[hidden]{display:none}
+.status-bar span{flex:1 1 auto}
+.share>summary{min-height:44px;display:flex;align-items:center;cursor:pointer}

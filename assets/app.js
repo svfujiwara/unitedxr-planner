@@ -30,11 +30,11 @@
       speakers: '登壇者', noSpeakers: '登壇者の掲載はありません', descJa: '説明(日本語訳)', descEn: '説明(公式の英語原文)', descJaNote: 'AI による全文訳です。迷ったときは英語原文と公式ページを確認してください。',
       official: '公式ページを開く ↗', officialNote: '(新しいタブで開きます)',
       openDetail: '詳しく読む', mineTitle: '私の予定', mineN: '参加予定 %n 件', mineEmpty: 'まだ参加予定がありません。', mineEmptyHint: '「時間割」または「一覧」で、気になる枠の「参加」を押してください。',
-      print: '印刷', ics: 'カレンダー(.ics)に書き出す', share: '共有リンク', copy: 'コピー', copied: 'コピーしました', copyFail: '選択して手動でコピーしてください',
-      shareHelp: 'このリンクを送ると、受け取った人は内容を確認してから自分の予定に取り込めます(サーバーは使いません)。',
+      print: '印刷', ics: 'カレンダー(.ics)に書き出す', share: '予定のバックアップ(リンク)', copy: 'コピー', copied: 'コピーしました', copyFail: '選択して手動でコピーしてください',
+      shareHelp: 'このリンクは予定のコピーです。二人の同期とは別物で、開いた端末では「その人自身の予定」だけが変わります(相手の予定には入りません)。取り込む前に確認が出ます。',
       clearAll: 'すべて解除', cleared: '参加予定をすべて解除しました', undo: '元に戻す', undone: '元に戻しました',
       sumConf: '⚠ かち合い %c 組・移動に注意 %t 件', sumOk: '✓ かち合いはありません', free: '空き %m 分',
-      shareNone: '共有リンクから読み取れる予定がありませんでした', shareTitle: '共有された予定が %n 件あります', shareUnknown: '(読み取れなかった %n 件は無視しました)', shareMerge: '自分の予定に追加する', shareReplace: '置き換える(いまの %n 件は消えます)', shareView: '中身を見る', shareIgnore: '取り込まない',
+      shareNone: '共有リンクから読み取れる予定がありませんでした', shareTitle: '予定のバックアップのリンクです(%n件)。取り込んでも変わるのは、あなた(自分)の予定だけで、相手の予定には入りません', shareUnknown: '(読み取れなかった %n 件は無視しました)', shareMerge: 'あなたの予定に加える', shareReplace: '置き換える(いまの %n 件は消えます)', shareView: '中身を見る', shareIgnore: '取り込まない(そのまま)',
       shareMerged: '共有された予定を追加しました(計 %n 件)', shareReplaced: '共有された予定に置き換えました(計 %n 件)',
       theme: 'テーマ', themeAuto: '自動', themeLight: 'ライト', themeDark: 'ダーク', lang: '言語',
       fab: '私の予定を見る(%n)',
@@ -47,10 +47,10 @@
       titleShort: 'UnitedXR 2026', allShort: '全日', navDuo: '二人', navMine: '私の予定', navMenu: 'メニュー', navAria: '表示の切り替え', duoTitle: '二人の予定',
       now: 'いま', nowLive: '進行中', nowNext: '次', nowIn: 'あと%u', nowTill: '〜%t', nowNone: '次の予定はありません', nowEmpty: '予定を選ぶと「次」が出ます', nowBefore: '開幕まで あと%d日', nowAfter: '会期は終了しました', nowBetween: '会期外です',
       nowOutToast: '会期外です。ブリュッセルはいま %d %t です(会期は 12/7〜9)', nowLineAria: 'ブリュッセルの現在時刻 %t', cnt: '件', removedNote: '公式の日程から削除された予定があり、参加予定から外しました(%n件): %t', hintPlus: '丸い「＋」を押すと参加予定に入ります。横にスクロールすると他の会場が見えます。★ は R&D のおすすめです。', legendBands: '左の時刻の帯: 青=自分の予定の時間、線=相手(%w)の予定の時間。「一緒」=同じ枠、「別行動」=重なる別の枠。', syncShort_ok_: '', syncShort_ok: '共有中', syncShort_pending: '未送信', syncShort_offline: '圏外', syncShort_error: '異常', syncShort_wait: '接続中', syncShort_off: '', duoIdle: '%w はいま予定なし・次は', nowLocal: '現地', nowJump: 'いまの位置へ移動',
-      whoTitle: 'あなたは誰ですか?', whoLead: '二人の予定を見分けるための印です(イニシャルだけ。この端末に記憶します)。あとからいつでも切り替えられます。', whoLater: '1人で使う(あとで決める)', whoSet: '%w として使います', whoBadgeAria: '自分は %w(押すと切り替え)', whoUnsetAria: '自分は誰か選ぶ', whoHow: '「＋ 参加」で参加予定に入ります。題を押すと全文・登壇者・公式リンクが開きます。時刻はブリュッセル現地時間です。',
-      roomTitle: '二人で共有', roomHint: '相手の予定をここに出すには、共有ルームを作って相手を招待します。', roomCreateShort: '共有ルームを作る', roomLead: 'F と N の予定を、その場で見せ合います。サーバーに保存されるのは、選んだセッションの番号と F / N の印だけです。', roomCreate: '共有ルームを作る', roomInvite: '招待リンクをコピー', roomSend: '招待リンクを送る', roomInviteHelp: 'リンクを知っている人は誰でもこのルームに入れます。二人以外には送らないでください。', roomLeave: 'この端末の共有をやめる', roomLeft: '共有をやめました(予定はこの端末に残ります)', roomNoServer: 'このブラウザには二人共有の設定がありません。設定リンクか招待リンクを開くと使えます(一人用ではそのまま使えます)。', epSwitchConfirm: '共有サーバーの場所が、いまのものと違うリンクです。切り替えると、予定の送り先が変わります。信頼できる相手のリンクのときだけ続けてください。切り替えますか?', roomSwitchConfirm: 'いまの共有ルームから、リンクの共有ルームへ切り替えます。よろしいですか?(いまの部屋の予定はこの端末に残りますが、もう同期されません)', setupDone: '二人共有の設定を取り込みました', syncDenied: 'アクセスコードが合いません。設定リンクか招待リンクを開き直してください。', roomJoined: '共有ルームに接続しました', copiedInvite: '招待リンクをコピーしました', roomYou: '自分',
+      whoTitle: 'あなたは誰ですか?', whoLead: 'F と N は、二人の予定を見分けるための印です(イニシャルだけ)。相手が N なら、あなたは F を選びます。この端末に記憶され、あとからいつでも切り替えられます。', whoLater: '1人で使う(あとで決める)', whoSet: '%w として使います', whoBadgeAria: '自分は %w(押すと切り替え)', whoUnsetAria: '自分は誰か選ぶ', whoHow: '「＋ 参加」で参加予定に入ります。題を押すと全文・登壇者・公式リンクが開きます。時刻はブリュッセル現地時間です。',
+      roomTitle: '二人で共有', roomHint: '相手の予定をここに出すには、共有ルームを作って相手を招待します。', roomCreateShort: '共有ルームを作る', roomLead: '二人の予定が自動で同期されています。サーバーに保存されるのは、選んだセッションの番号と F / N の印だけです。自分が F か N かは、メニューの「あなたは誰ですか?」でいつでも切り替えられます。', roomCreate: '共有ルームを作る', roomInvite: '招待リンクをコピー', roomSend: '招待リンクを送る', roomInviteHelp: 'リンクを知っている人は誰でもこのルームに入れます。二人以外には送らないでください。', roomLeave: 'この端末の共有をやめる', roomLeft: '共有をやめました(予定はこの端末に残ります)', roomNoServer: '二人共有はまだ始まっていません。開始リンク(または QR)を開くと始まります。一人用ではそのまま使えます。', epSwitchConfirm: '共有サーバーの場所が、いまのものと違うリンクです。切り替えると、予定の送り先が変わります。信頼できる相手のリンクのときだけ続けてください。切り替えますか?', roomSwitchConfirm: 'いまの共有ルームから、リンクの共有ルームへ切り替えます。よろしいですか?(いまの部屋の予定はこの端末に残りますが、もう同期されません)', setupDone: '二人共有の設定を取り込みました', syncDenied: 'アクセスコードが合いません。開始リンクを開き直してください。', statusNone: '二人共有はまだ始まっていません。開始リンク(または QR)を開いてください。', statusWho: '自分が F か N かを選ぶと、共有が始まります。', statusError: '共有サーバーに届いていません。通信を確かめるか、開始リンクを開き直してください。', startedAs: '%w として、二人共有を始めました', sharedNote: '参加予定に追加しました。相手の画面にも数秒で出ます', syncNone: '共有なし', roomJoined: '共有ルームに接続しました', copiedInvite: '招待リンクをコピーしました', roomYou: '自分',
       syncOk: '同期済み', syncPending: '未送信', syncOffline: 'オフライン', syncError: '接続エラー', syncWait: '接続中', syncOff: '共有なし',
-      duoNone: '共有ルームを作るか、招待リンクを開くと、二人の予定がここに並びます。', duoEmpty: 'まだ誰も参加予定を選んでいません。', together: '一緒', apart: '別行動', onlyW: '%w だけ', duoNow: 'いまの二人', whoUsed: '相手の端末が使用中', duoStale: '通信できていません。相手の予定は %h 時点の内容です(現地時間)。',  duoAt: '%w はいま', duoNextOf: '%w は次', duoNothing: '予定なし', duoLead: '同じ枠なら「一緒」、重なる別の枠なら「別行動」です。',
+      duoNone: '共有ルームを作るか、招待リンクを開くと、二人の予定がここに並びます。', duoEmpty: 'まだ誰も参加予定を選んでいません。', together: '一緒', apart: '別行動', onlyW: '%w だけ', duoNow: 'いまの二人', whoUsed: '相手が使っている印', duoStale: '通信できていません。相手の予定は %h 時点の内容です(現地時間)。',  duoAt: '%w はいま', duoNextOf: '%w は次', duoNothing: '予定なし', duoLead: '同じ枠なら「一緒」、重なる別の枠なら「別行動」です。',
       menuTitle: 'メニュー', filtersTitle: '検索・絞り込み', showResults: '%n 件を見る', menuRecs: '★ おすすめ一覧を開く', helpTitle: '使い方・凡例', done: '閉じる', display: '表示', sheetClose: '閉じる',
       privNote2: '共有ルームを使うときだけ、選んだセッションの番号と F / N の印が共有サーバー(Cloudflare)に送られます。', peerUpdated: '%w の予定が更新されました', peerAdded: '%w が %t を選びました', bandHelp: '時間割の帯: 青=自分の予定が決まっている時間、赤の斜線(⚠)=自分の予定どうしが重なっている時間、破線=相手の時間。時刻軸の「一緒」=同じ枠、「別行動」=重なる別の枠。決まった時間帯の、選んでいない他会場の枠は薄く表示します。', peerRemoved: '%w が %t を外しました', peerMany: '%w の予定が %n 件変わりました(%t ほか)', flowBtn: '二人の流れ', stNone: ''
     },
@@ -78,7 +78,7 @@
       shareHelp: 'Whoever opens this link can review it and then import it into their own plan (no server involved).',
       clearAll: 'Remove all', cleared: 'Removed all sessions from your plan', undo: 'Undo', undone: 'Undone',
       sumConf: '⚠ %c clash(es), %t walking warning(s)', sumOk: '✓ No clashes', free: '%m min free',
-      shareNone: 'No readable sessions in the shared link', shareTitle: 'A shared plan with %n session(s)', shareUnknown: '(%n unreadable item(s) ignored)', shareMerge: 'Add to my plan', shareReplace: 'Replace my plan (%n current will be lost)', shareView: 'See contents', shareIgnore: 'Ignore',
+      shareNone: 'No readable sessions in the shared link', shareTitle: 'This is a plan backup link (%n session(s)). Importing changes only YOUR plan; it does not go into the other person\'s plan', shareUnknown: '(%n unreadable item(s) ignored)', shareMerge: 'Add to my plan', shareReplace: 'Replace my plan (%n current will be lost)', shareView: 'See contents', shareIgnore: 'Ignore',
       shareMerged: 'Shared sessions added (%n total)', shareReplaced: 'Replaced with the shared plan (%n total)',
       theme: 'Theme', themeAuto: 'Auto', themeLight: 'Light', themeDark: 'Dark', lang: 'Language',
       fab: 'View my plan (%n)',
@@ -92,7 +92,7 @@
       now: 'Now', nowLive: 'Live', nowNext: 'Next', nowIn: 'in %u', nowTill: 'until %t', nowNone: 'Nothing planned next', nowEmpty: 'Pick sessions and the next one shows here', nowBefore: 'Starts in %d day(s)', nowAfter: 'The event has ended', nowBetween: 'Outside the event',
       nowOutToast: 'Outside the event. It is %d %t in Brussels (event: 7–9 Dec)', nowLineAria: 'Current time in Brussels %t', cnt: '', removedNote: 'Sessions removed from the official agenda were dropped from your plan (%n): %t', hintPlus: 'Press the round "+" to add a session. Scroll sideways for other venues. ★ marks the R&D picks.', legendBands: 'Bands by the time axis: blue = your time, line = the other person (%w). "Together" = same session, "Apart" = overlapping different sessions.', syncShort_ok_: '', syncShort_ok: 'Synced', syncShort_pending: 'Unsent', syncShort_offline: 'Offline', syncShort_error: 'Error', syncShort_wait: '…', syncShort_off: '', duoIdle: '%w: nothing now · next', nowLocal: 'Local', nowJump: 'Jump to now',
       whoTitle: 'Who are you?', whoLead: 'A mark to tell your two plans apart (initial only, remembered on this device). You can switch any time.', whoLater: 'Decide later', whoSet: 'Using as %w', whoBadgeAria: 'I am %w (press to switch)', whoUnsetAria: 'Choose who you are', whoHow: 'Press "Join" to add a session. Open a title for the full text, speakers and the official link. Times are Brussels local time.',
-      roomTitle: 'Share with each other', roomHint: 'To see the other person\'s plan here, create a shared room and invite them.', roomCreateShort: 'Create shared room', roomLead: 'See each other\'s plans live. Only the numbers of the sessions you pick and your F / N mark are stored on the server.', roomCreate: 'Create a shared room', roomInvite: 'Copy invite link', roomSend: 'Send invite link', roomInviteHelp: 'Anyone with the link can join this room. Send it to the two of you only.', roomLeave: 'Stop sharing on this device', roomLeft: 'Stopped sharing (your plan stays on this device)', roomNoServer: 'Sharing is not set up in this browser. Open a setup link or an invite link (solo use works as is).', epSwitchConfirm: 'This link points to a different sync server, so your plan would be sent elsewhere. Continue only if you trust the sender. Switch?', roomSwitchConfirm: 'Switch from the current shared room to the one in this link? (Your current plan stays on this device but will no longer sync.)', setupDone: 'Sharing is set up', syncDenied: 'The access code does not match. Open the setup or invite link again.', roomJoined: 'Connected to the shared room', copiedInvite: 'Invite link copied', roomYou: 'You',
+      roomTitle: 'Share with each other', roomHint: 'To see the other person\'s plan here, create a shared room and invite them.', roomCreateShort: 'Create shared room', roomLead: 'Your two plans sync automatically. Only the numbers of the sessions you pick and your F / N mark are stored on the server. You can switch between F and N any time in the menu.', roomCreate: 'Create a shared room', roomInvite: 'Copy invite link', roomSend: 'Send invite link', roomInviteHelp: 'Anyone with the link can join this room. Send it to the two of you only.', roomLeave: 'Stop sharing on this device', roomLeft: 'Stopped sharing (your plan stays on this device)', roomNoServer: 'Sharing has not started. Open the start link (or QR) to begin. Solo use works as is.', epSwitchConfirm: 'This link points to a different sync server, so your plan would be sent elsewhere. Continue only if you trust the sender. Switch?', roomSwitchConfirm: 'Switch from the current shared room to the one in this link? (Your current plan stays on this device but will no longer sync.)', setupDone: 'Sharing is set up', syncDenied: 'The access code does not match. Open the start link again.', statusNone: 'Two-person sharing has not started. Open the start link (or QR).', statusWho: 'Choose whether you are F or N to start sharing.', statusError: 'Cannot reach the sync server. Check your connection or open your start link again.', startedAs: 'Sharing started as %w', sharedNote: 'Added. It appears on the other person\'s screen within seconds', syncNone: 'Not shared', roomJoined: 'Connected to the shared room', copiedInvite: 'Invite link copied', roomYou: 'You',
       syncOk: 'Synced', syncPending: 'Unsent', syncOffline: 'Offline', syncError: 'Connection error', syncWait: 'Connecting', syncOff: 'Not shared',
       duoNone: 'Create a shared room or open an invite link to see both plans here.', duoEmpty: 'Nobody has picked sessions yet.', together: 'Together', apart: 'Apart', onlyW: 'Only %w', duoNow: 'Right now', whoUsed: 'In use on another device', duoStale: 'Not connected. The other plan is as of %h (local time).',  duoAt: '%w is at', duoNextOf: '%w next', duoNothing: 'Nothing planned', duoLead: 'The same session = together; overlapping different sessions = apart.',
       menuTitle: 'Menu', filtersTitle: 'Search & filters', showResults: 'Show %n', menuRecs: 'Open the ★ picks list', helpTitle: 'Help & legend', done: 'Close', display: 'Display', sheetClose: 'Close',
@@ -155,7 +155,7 @@
   function liveSet() { var a = nowFor(sel).ongoing, b = duoOn() ? nowFor(peer.ids).ongoing : []; return new Set(a.concat(b)); }
 
   // ----- 同期(見えている間だけ、数秒おきに確認する) -----
-  function setStatus(st) { if (sync.status !== st) { var was = sync.status; sync.status = st; renderSync(); if (/offline|error/.test(st) !== /offline|error/.test(was) && state.openId == null && (state.view === 'grid' || state.sheet === 'flow')) render(); } }
+  function setStatus(st) { if (sync.status !== st) { var was = sync.status; sync.status = st; renderSync(); renderStatusBar(); if (/offline|error/.test(st) !== /offline|error/.test(was) && state.openId == null && (state.view === 'grid' || state.sheet === 'flow')) render(); } }
   function syncEnabled() { return !!(canShare() && roomKey); }
   function syncInterval() { var base = Date.now() - sync.lastActive < 60000 ? 4000 : 10000; return sync.fails ? Math.min(30000, base * Math.pow(2, sync.fails)) : base; }
   function schedule(ms) { clearTimeout(sync.timer); if (document.hidden || !syncEnabled()) return; sync.timer = setTimeout(syncTick, ms); }
@@ -231,17 +231,12 @@
     if (joined && who) toast(t('roomJoined'));
     if (!who && !state.sheet) openSheet('who');
   }
-  function leaveRoom() {
-    var old = roomKey; stopSync(); roomKey = null; store.set(KEY_ROOM, ''); peer.ids = new Set(); savePeer(); setStatus('off'); render();
-    toast(t('roomLeft'), function () { setRoom(old); });
-  }
   function switchWho(w) {
     if (w === who) return;
     if (who) { selby[who] = Array.from(sel); store.set(KEY_SELBY, JSON.stringify(selby)); sel = new Set(C.sanitizeIds(selby[w] || [], known)); C.saveSelection(store, sel); }
     who = w; store.set(KEY_WHO, w); peer.ids = localPeer(); savePeer(); sync.people = null;
     stopSync(); startSync(); render();
   }
-  function inviteUrl() { return location.href.split('#')[0] + '#room=' + roomKey + '&ep=' + encodeURIComponent(ENDPOINT) + '&code=' + CODE; }
   function copyText(text, okMsg) {
     function done(ok) { toast(ok ? okMsg : t('copyFail')); say(ok ? okMsg : t('copyFail')); }
     function legacy() { var ta = h('textarea', { readonly: true, style: 'position:fixed;left:-9999px;top:0;font-size:16px' }); ta.value = text; document.body.appendChild(ta); ta.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} ta.remove(); done(ok); }
@@ -329,6 +324,7 @@
     saveSel(); render();
     say(t(sel.has(id) ? 'joinedAdd' : 'joinedDel', { n: sel.size }) + ': ' + title(s));
     if (!sel.has(id)) toast(t('joinedDel', { n: sel.size }), function () { sel.add(id); saveSel(); render(); });
+    else if (roomOn() && who) toast(t('sharedNote'));
   }
   function setView(v) {
     state.view = v;
@@ -419,7 +415,6 @@
     var peerToday = duo ? dayS.filter(function (s) { return !s.ops && peer.ids.has(s.id); }) : [];
     if (duo && roomOn() && (!sync.lastOk || Date.now() - sync.lastOk > 60000 || sync.status === 'offline' || sync.status === 'error')) root.classList.add('peer-stale');
     if (duo && (sync.status === 'offline' || sync.status === 'error')) { root.appendChild(h('p', { class: 'duo-stale', role: 'status', text: t('duoStale', { h: sync.lastOk ? C.hhmm(C.brusselsParts(sync.lastOk).min) : '--:--' }) })); }
-    if (who && !roomOn() && canShare() && !localPeer().size) root.appendChild(h('div', { class: 'room-hint' }, h('span', { text: t('roomHint') }), h('button', { type: 'button', class: 'btn btn-primary', 'data-act': 'menu', text: t('roomCreateShort') })));
     if (!sel.size) root.appendChild(h('p', { class: 'hint-line', text: t('hintPlus') }));
     else if ((duo || peerToday.length) && store.get('uxr26.legendOff') !== '1') root.appendChild(h('p', { class: 'hint-line' }, h('span', { text: t('legendBands', { w: pw || '' }) }), h('button', { type: 'button', class: 'hint-x', 'data-act': 'legendoff', 'aria-label': t('introClose'), text: '✕' })));
     var head = h('div', { class: 'tt-head', style: 'grid-template-columns:' + cols }, h('div', { class: 'tt-corner' }));
@@ -524,7 +519,7 @@
       h('button', { type: 'button', class: 'btn btn-quiet', 'data-act': 'clearall', text: t('clearAll') })));
     root.appendChild(h('p', { class: 'share-help no-print', text: t('gcalHelp') }));
     var url = shareUrl();
-    root.appendChild(h('div', { class: 'share no-print' }, h('label', { for: 'shareUrl', class: 'share-l', text: t('share') }),
+    root.appendChild(h('details', { class: 'share no-print' }, h('summary', { class: 'share-l', text: t('share') }), h('label', { for: 'shareUrl', class: 'sr-only', text: t('share') }),
       h('div', { class: 'share-row' }, h('input', { id: 'shareUrl', type: 'text', readonly: true, value: url, class: 'share-in' }), h('button', { type: 'button', class: 'btn', 'data-act': 'copy', text: t('copy') })),
       h('p', { class: 'share-help', text: t('shareHelp') })));
     var cur = -1, sec, prev = null;
@@ -674,6 +669,16 @@
     q('now-mid').textContent = mid; q('now-r').textContent = right;
     btn.setAttribute('aria-label', t('nowLineAria', { t: C.hhmm(I.min) }) + '. ' + mid + (right ? ' ' + right : ''));
   }
+  // 同期が始まっていない・失敗しているときに、理由と次の一手を時間割の上に出す(黙らせない)
+  function renderStatusBar() {
+    var el = $('statusBar'), msg = '', act = null;
+    if (!canShare() || !roomKey) msg = t('statusNone');
+    else if (!who) { msg = t('statusWho'); act = ['who', t('whoTitle')]; }
+    else if (sync.denied) msg = t('syncDenied');
+    else if (sync.status === 'error') msg = t('statusError');
+    el.hidden = !msg; if (!msg) { el.replaceChildren(); return; }
+    el.replaceChildren(h('span', { text: msg }), act ? h('button', { type: 'button', class: 'btn', 'data-act': act[0], text: act[1] }) : null);
+  }
   function renderChrome() {
     $('h1').textContent = t('titleShort'); $('skip').textContent = t('skip');
     if (state.theme === 'auto') document.documentElement.removeAttribute('data-theme'); else document.documentElement.setAttribute('data-theme', state.theme);
@@ -684,12 +689,12 @@
     $('hdTools').replaceChildren(
       h('button', { type: 'button', class: 'hd-btn', 'data-act': 'filters', 'data-fk': 'filters', 'aria-label': t('filtersTitle') + (n ? ' (' + n + ')' : '') }, icon('search'), n ? h('span', { class: 'hd-n', text: String(n), 'aria-hidden': 'true' }) : null),
       h('button', { type: 'button', class: 'hd-btn hd-who', 'data-act': 'who', 'data-fk': 'who', 'aria-label': who ? t('whoBadgeAria', { w: who }) : t('whoUnsetAria') }, whoBtn));
-    renderSync(); renderDayBar(); renderNow(); renderNav(); renderShareBanner();
+    renderSync(); renderDayBar(); renderNow(); renderNav(); renderShareBanner(); renderStatusBar();
   }
 
   // ---------- シート(検索・メニュー・自分は誰か) ----------
   function sheetFrame(title, body) {
-    return [h('div', { class: 'd-top' }, h('span', { class: 'd-label sh-title', id: 'sTitle', text: title }), h('button', { type: 'button', class: 'icon-btn d-close', 'data-act': 'sclose', 'aria-label': t('sheetClose'), text: '✕', id: 'sheetClose' })),
+    return [h('div', { class: 'd-top' }, h('span', { class: 'd-label sh-title', id: 'sTitle', text: title }), whyForced() ? null : h('button', { type: 'button', class: 'icon-btn d-close', 'data-act': 'sclose', 'aria-label': t('sheetClose'), text: '✕', id: 'sheetClose' })),
       h('div', { class: 'd-scroll sh-scroll', id: 'sScroll' }, body)];
   }
   function usedNote(w) {
@@ -724,21 +729,14 @@
   }
   function whoBody(first) {
     return [h('p', { class: 'sh-lead', text: t('whoLead') }), whoPicker(), first ? h('p', { class: 'note', text: t('whoHow') }) : null,
-      h('div', { class: 'sh-actions' }, h('button', { type: 'button', class: who ? 'btn btn-quiet' : 'btn', 'data-act': 'sclose', text: who ? t('done') : t('whoLater') }))];
+      whyForced() ? null : h('div', { class: 'sh-actions' }, h('button', { type: 'button', class: who ? 'btn btn-quiet' : 'btn', 'data-act': 'sclose', text: who ? t('done') : t('whoLater') }))];
   }
   function roomSection() {
     var sec = h('section', { class: 'dsec' }, h('h3', { text: t('roomTitle') }));
-    sec.appendChild(h('p', { class: 'note sh-first', text: canShare() ? t('roomLead') : t('roomNoServer') }));
+    var st = who && roomOn() ? sync.status : 'off', label = t({ ok: 'syncOk', pending: 'syncPending', offline: 'syncOffline', error: 'syncError', wait: 'syncWait', off: 'syncOff' }[st]);
+    sec.appendChild(h('p', { class: 'sync-line' }, h('span', { class: 'sync-b', 'data-s': st }, h('i', { class: 'sync-dot', 'aria-hidden': 'true' }), h('span', { text: roomOn() && who ? label : t('syncNone') }))));
+    sec.appendChild(h('p', { class: 'note sh-first', text: roomOn() ? t('roomLead') : t('roomNoServer') }));
     sec.appendChild(h('p', { class: 'fl-l', text: t('whoTitle') })); sec.appendChild(whoPicker());
-    if (!canShare()) return sec;
-    if (!roomKey) { sec.appendChild(h('p', {}, h('button', { type: 'button', class: 'btn btn-primary btn-wide', 'data-act': 'roomcreate', text: t('roomCreate') }))); return sec; }
-    var st = who ? sync.status : 'off', label = t({ ok: 'syncOk', pending: 'syncPending', offline: 'syncOffline', error: 'syncError', wait: 'syncWait', off: 'syncOff' }[st]);
-    if (sync.denied) sec.appendChild(h('p', { class: 'warn w-c', role: 'alert', text: t('syncDenied') }));
-    sec.appendChild(h('p', { class: 'sync-line' }, h('span', { class: 'sync-b', 'data-s': st }, h('i', { class: 'sync-dot', 'aria-hidden': 'true' }), h('span', { text: label }))));
-    sec.appendChild(h('div', { class: 'sh-actions col' }, h('button', { type: 'button', class: 'btn btn-wide', 'data-act': 'roominvite', text: t('roomInvite') }),
-      navigator.share ? h('button', { type: 'button', class: 'btn btn-wide', 'data-act': 'roomsend', text: t('roomSend') }) : null,
-      h('p', { class: 'note', text: t('roomInviteHelp') }),
-      h('button', { type: 'button', class: 'btn btn-quiet btn-wide', 'data-act': 'roomleave', text: t('roomLeave') })));
     return sec;
   }
   function menuBody() {
@@ -775,8 +773,9 @@
     if (f) f.focus();
     renderNav();
   }
+  function whyForced() { return state.sheet === 'who' && !who && canShare() && !!roomKey; }   // 同期の設定直後は、F か N を選ぶまで閉じない
   function closeSheet(fromPop) {
-    if (!state.sheet) return;
+    if (!state.sheet || whyForced()) return;
     var k = state.sheet; state.sheet = null; dropHistory(fromPop);
     $('sheet').hidden = true; $('scrim').hidden = true; setInert(false);
     if (k === 'who') store.set(KEY_ASKED, '1');
@@ -914,7 +913,7 @@
 
   // ---------- 共有リンクの受け取り ----------
   var pendingShare = null;
-  function adoptRoomFromHash() {   // 招待・設定リンク(#room= #ep= #code=)を取り込み、取り込んだ分はアドレスから消す
+  function adoptRoomFromHash() {   // 開始リンク(#ep= #code= #room= #as=)を取り込み、取り込んだ分はアドレスから消す
     var ex = C.extractSecrets(location.hash);
     if (!/(^|[#&])(room|ep|code)=/.test(location.hash)) return;
     try { history.replaceState(null, '', location.pathname + location.search + (ex.rest ? '#' + ex.rest : '')); } catch (e) {}
@@ -923,8 +922,8 @@
     var cfg = false;
     if (ex.ep && ex.ep !== ENDPOINT) { if (epChange && !ex.code) { CODE = ''; store.set('uxr26.code', ''); } ENDPOINT = ex.ep; store.set('uxr26.ep', ex.ep); cfg = true; }   // 場所が変わるときは、古いコードを新しい場所へ送らない
     if (ex.code && ex.code !== CODE) { CODE = ex.code; store.set('uxr26.code', ex.code); cfg = true; }
-    if (ex.room && ex.room !== roomKey) { setRoom(ex.room, true); return; }
-    if (cfg) { startSync(); render(); if (canShare()) toast(t('setupDone')); }
+    if (ex.room && ex.room !== roomKey) { setRoom(ex.room, false); cfg = true; }
+    if (cfg) { startSync(); render(); if (roomOn() && !who && !state.sheet) openSheet('who'); }
   }
   function checkHash() {
     adoptRoomFromHash();
@@ -943,9 +942,9 @@
       h('p', { class: 'sb-t', text: t('shareTitle', { n: list.length }) + (p.unknown ? ' ' + t('shareUnknown', { n: p.unknown }) : '') }),
       h('details', { class: 'sb-d' }, h('summary', { text: t('shareView') }), h('ul', {}, list.map(function (s) { return h('li', { text: fmtDate(s.date, true) + ' ' + fmtRange(s) + ' ' + title(s) }); }))),
       h('div', { class: 'sb-a' },
-        h('button', { type: 'button', class: 'btn btn-primary', text: t('shareMerge'), onclick: function () { var ids = Array.from(sel).concat(p.ids); pendingShare = null; clearHash(); state.view = 'mine'; savePrefs(); setSel(ids, t('shareMerged', { n: new Set(ids).size }), true); $('main').scrollTop = 0; } }),
+        h('button', { type: 'button', class: 'btn', text: t('shareMerge'), onclick: function () { var ids = Array.from(sel).concat(p.ids); pendingShare = null; clearHash(); state.view = 'mine'; savePrefs(); setSel(ids, t('shareMerged', { n: new Set(ids).size }), true); $('main').scrollTop = 0; } }),
         sel.size ? h('button', { type: 'button', class: 'btn', text: t('shareReplace', { n: sel.size }), onclick: function () { pendingShare = null; clearHash(); state.view = 'mine'; savePrefs(); setSel(p.ids, t('shareReplaced', { n: p.ids.length }), true); $('main').scrollTop = 0; } }) : null,
-        h('button', { type: 'button', class: 'btn btn-quiet', text: t('shareIgnore'), onclick: function () { pendingShare = null; clearHash(); render(); } })));
+        h('button', { type: 'button', class: 'btn btn-primary', text: t('shareIgnore'), onclick: function () { pendingShare = null; clearHash(); render(); } })));
   }
 
   // ---------- 動作(.ics・コピー・印刷) ----------
@@ -979,10 +978,6 @@
       else if (act === 'menu') { if (state.sheet === 'menu') return; if (state.sheet) closeSheet(); openSheet('menu', b); }
       else if (act === 'now') jumpNow();
       else if (act === 'setwho') { var w = b.getAttribute('data-who'); store.set(KEY_ASKED, '1'); switchWho(w); say(t('whoSet', { w: w })); if (state.sheet === 'who') closeSheet(); else renderSheet(); toast(t('whoSet', { w: w })); }
-      else if (act === 'roomcreate') { setRoom(C.newRoomKey(), false); }
-      else if (act === 'roominvite') copyText(inviteUrl(), t('copiedInvite'));
-      else if (act === 'roomsend') { try { navigator.share({ title: t('titleShort'), url: inviteUrl() }).catch(function () {}); } catch (e) {} }
-      else if (act === 'roomleave') leaveRoom();
       else if (act === 'gotorecs') { closeSheet(); state.view = 'recs'; savePrefs(); render(); }
       else if (act === 'prev') stepDetail(-1); else if (act === 'next') stepDetail(1);
       else if (act === 'print') window.print();
@@ -1073,5 +1068,5 @@
   setInterval(tickNow, 15000);
   noticeRemoved();
   render(); adoptRoomFromHash(); checkHash(); startSync();
-  if (!who && !state.sheet && !store.get(KEY_ASKED) && !pendingShare) openSheet('who');
+  if (!who && !state.sheet && (roomOn() || (!store.get(KEY_ASKED) && !pendingShare))) openSheet('who');
 })();
